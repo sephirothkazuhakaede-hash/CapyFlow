@@ -1,0 +1,46 @@
+name: Build unsigned IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        uses: maxim-lobanov/setup-xcode@v1
+        with:
+          xcode-version: latest-stable
+
+      - name: Resolve packages
+        run: xcodebuild -resolvePackageDependencies -workspace BitChord.xcworkspace -scheme BitChord
+
+      - name: Build unsigned archive
+        run: >-
+          xcodebuild archive
+          -workspace BitChord.xcworkspace
+          -scheme BitChord
+          -configuration Release
+          -destination 'generic/platform=iOS'
+          -archivePath "$RUNNER_TEMP/CapyFlow.xcarchive"
+          CODE_SIGNING_ALLOWED=NO
+          CODE_SIGNING_REQUIRED=NO
+          CODE_SIGN_IDENTITY=""
+
+      - name: Package IPA
+        run: |
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/CapyFlow.xcarchive/Products/Applications/BitChord.app" "$RUNNER_TEMP/ipa/Payload/CapyFlow.app"
+          ditto -c -k --sequesterRsrc --keepParent "$RUNNER_TEMP/ipa/Payload" "$RUNNER_TEMP/CapyFlow-unsigned.ipa"
+
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: CapyFlow-unsigned-ipa
+          path: ${{ runner.temp }}/CapyFlow-unsigned.ipa
+          if-no-files-found: error
