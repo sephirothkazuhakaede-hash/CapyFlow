@@ -88,10 +88,16 @@ private struct ClearSearchTextField: UIViewRepresentable {
     var focus: FocusState<Bool>.Binding
     let onSubmit: () -> Void
 
+    final class SearchInput: UITextField {
+        override func selectionRects(for range: UITextRange) -> [UITextSelectionRect] {
+            []
+        }
+    }
+
     func makeCoordinator() -> Coordinator { Coordinator(self) }
 
     func makeUIView(context: Context) -> UITextField {
-        let field = UITextField(frame: .zero)
+        let field = SearchInput(frame: .zero)
         field.delegate = context.coordinator
         field.backgroundColor = .clear
         field.layer.backgroundColor = UIColor.clear.cgColor
