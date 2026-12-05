@@ -222,12 +222,12 @@ public struct ArtworkSeed: Hashable, Sendable {
                     saturation: { adaptedArtworkSaturation($0, minimum: 0.55, maximum: 1) },
                     lightness: { constrain($0, 0.62, 0.78) }
                 ),
-                onBackground: .white,
+                onBackground: ThemeColor(argb: 0xFFD8_B8FF),
                 // Well above the grey the untinted screens use for secondary text. A
                 // tint is a *coloured* background, not a black one, so the contrast a
                 // dim grey has against black is not the contrast it has here — artist
                 // names were sinking into the wash on mid-toned sleeves.
-                onBackgroundVariant: ThemeColor.white.withAlpha(0.80),
+                onBackgroundVariant: ThemeColor(argb: 0xFFB6_9ACF),
                 divider: ThemeColor.white.withAlpha(0.12)
             )
         } else {
@@ -248,8 +248,8 @@ public struct ArtworkSeed: Hashable, Sendable {
                     saturation: { adaptedArtworkSaturation($0, minimum: 0.55, maximum: 1) },
                     lightness: { constrain($0, 0.30, 0.44) }
                 ),
-                onBackground: .black,
-                onBackgroundVariant: ThemeColor.black.withAlpha(0.70),
+                onBackground: ThemeColor(argb: 0xFF65_35A6),
+                onBackgroundVariant: ThemeColor(argb: 0xFF80_5DB0),
                 divider: ThemeColor.black.withAlpha(0.10)
             )
         }

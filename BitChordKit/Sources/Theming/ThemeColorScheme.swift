@@ -39,28 +39,28 @@ public struct ThemeColorScheme: Hashable, Sendable {
         self.outline = outline
     }
 
-    public static let dark = ThemeColorScheme(
-        primary: .white,
-        onPrimary: .black,
-        background: .black,
-        onBackground: .white,
-        surface: ThemeColor(argb: 0xFF0D_0D0F),
-        onSurface: .white,
-        surfaceVariant: ThemeColor(argb: 0xFF1C_1C1E),
-        onSurfaceVariant: ThemeColor(argb: 0xFF8E_8E93),
-        outline: ThemeColor(argb: 0xFF2C_2C2E)
-    )
+   public static let dark = ThemeColorScheme(
+    primary: ThemeColor(argb: 0xFFC9_A0FF),
+    onPrimary: .black,
+    background: .black,
+    onBackground: ThemeColor(argb: 0xFFD8_B8FF),
+    surface: ThemeColor(argb: 0xFF0D_0D0F),
+    onSurface: ThemeColor(argb: 0xFFC9_A0FF),
+    surfaceVariant: ThemeColor(argb: 0xFF1C_1C1E),
+    onSurfaceVariant: ThemeColor(argb: 0xFFB69ACF),
+    outline: ThemeColor(argb: 0xFF2C_2C2E)
+)
 
     public static let light = ThemeColorScheme(
-        primary: .black,
-        onPrimary: .white,
-        background: .white,
-        onBackground: .black,
-        surface: ThemeColor(argb: 0xFFF7_F7F9),
-        onSurface: .black,
-        surfaceVariant: ThemeColor(argb: 0xFFF2_F2F7),
-        onSurfaceVariant: ThemeColor(argb: 0xFF6E_6E73),
-        outline: ThemeColor(argb: 0xFFE5_E5EA)
+    primary: ThemeColor(argb: 0xFF6535A6),
+    onPrimary: .white,
+    background: .white,
+    onBackground: ThemeColor(argb: 0xFF6535A6),
+    surface: ThemeColor(argb: 0xFFF7_F7F9),
+    onSurface: ThemeColor(argb: 0xFF6535A6),
+    surfaceVariant: ThemeColor(argb: 0xFFF2_F2F7),
+    onSurfaceVariant: ThemeColor(argb: 0xFF805DB0),
+    outline: ThemeColor(argb: 0xFFE5_E5EA)
     )
 
     public static func forDarkTheme(_ dark: Bool) -> ThemeColorScheme {
