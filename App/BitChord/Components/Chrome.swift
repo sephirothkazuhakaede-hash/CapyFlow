@@ -69,6 +69,8 @@ struct SearchField: View {
                 .onSubmit(onSubmit)
                 .textFieldStyle(.plain)
                 .frame(maxWidth: .infinity, minHeight: 22)
+                .background(AppTheme.searchFieldBackground)
+                .clipped()
                 .accessibilityIdentifier("search.field")
             if !text.isEmpty {
                 Button {
