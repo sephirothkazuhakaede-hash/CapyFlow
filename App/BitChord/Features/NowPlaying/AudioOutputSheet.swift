@@ -47,7 +47,7 @@ struct AudioOutputSheet: View {
         .sheet(item: $pipeline) { snapshot in
             AudioPipelineSheet(pipeline: snapshot.pipeline, isPlaying: isPlaying)
                 .presentationDetents([.large])
-                .presentationBackground(AppTheme.background.opacity(0.94))
+                .presentationBackground(AppTheme.sheetBackground)
                 // White-on-material like the sheet it opens from, whatever the system appearance.
                 .preferredColorScheme(.dark)
         }

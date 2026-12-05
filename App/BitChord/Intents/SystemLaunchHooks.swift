@@ -11,6 +11,14 @@ extension AppDelegate {
         UIScrollView.appearance().backgroundColor = UIColor(AppTheme.background)
         UINavigationBar.appearance().tintColor = UIColor(AppTheme.accent)
 
+        let navigationAppearance = UINavigationBarAppearance()
+        navigationAppearance.configureWithOpaqueBackground()
+        navigationAppearance.backgroundColor = UIColor(AppTheme.sheetBackground)
+        navigationAppearance.titleTextAttributes = [.foregroundColor: UIColor(AppTheme.lyricsPrimary)]
+        navigationAppearance.largeTitleTextAttributes = [.foregroundColor: UIColor(AppTheme.lyricsPrimary)]
+        UINavigationBar.appearance().standardAppearance = navigationAppearance
+        UINavigationBar.appearance().scrollEdgeAppearance = navigationAppearance
+
         let tabBarAppearance = UITabBarAppearance()
         tabBarAppearance.configureWithOpaqueBackground()
         tabBarAppearance.backgroundColor = UIColor(AppTheme.background)
@@ -26,9 +34,6 @@ extension AppDelegate {
         UITabBar.appearance().tintColor = UIColor(AppTheme.lyricsAccent)
         UITabBar.appearance().unselectedItemTintColor = UIColor(AppTheme.textSecondary)
         UITabBar.appearance().standardAppearance = tabBarAppearance
-        if #available(iOS 15.0, *) {
-            UITabBar.appearance().scrollEdgeAppearance = tabBarAppearance
-        }
 
         MainActor.assumeIsolated {
             SharedLinkInbox.shared.start()

@@ -19,6 +19,7 @@ enum AppTheme {
     static let lyricsAccent = Color(red: 0xC9 / 255, green: 0x8B / 255, blue: 0xFF / 255)
     static let background = Color(red: 0xED / 255, green: 0xE0 / 255, blue: 0xFA / 255)
     static let backgroundDeep = Color(red: 0xDC / 255, green: 0xC8 / 255, blue: 0xF0 / 255)
+    static let sheetBackground = Color(red: 0x4B / 255, green: 0x35 / 255, blue: 0x66 / 255)
 
     /// The page gutter every shelf and row lines up on (Android's `PAGE_GUTTER`).
     static let gutter: CGFloat = 16
