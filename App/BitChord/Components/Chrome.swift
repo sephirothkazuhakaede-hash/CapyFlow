@@ -64,7 +64,6 @@ struct SearchField: View {
                 .autocorrectionDisabled()
                 .submitLabel(.search)
                 .onSubmit(onSubmit)
-                .foregroundStyle(AppTheme.textPrimary)
                 .accessibilityIdentifier("search.field")
             if !text.isEmpty {
                 Button {
