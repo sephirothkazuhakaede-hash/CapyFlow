@@ -82,6 +82,7 @@ struct SettingsScreen: View {
                 }
             }
             .settingsGroupList()
+            .scrollContentBackground(.hidden)
             // What is left after a keystroke is a different list, and the offset the last one was
             // scrolled to means nothing in it.
             .onChange(of: query) { _, _ in
@@ -93,7 +94,6 @@ struct SettingsScreen: View {
         .background { SearchFieldRedraw() }
         .navigationTitle(L10n.settings)
         .navigationBarTitleDisplayMode(.large)
-        .toolbarBackground(Color.clear, for: .navigationBar)
         .navigationDestination(isPresented: $openingSpotifyCanvas) { SpotifyCanvasSetupScreen() }
         .task {
             for await status in app.network.statusUpdates() {

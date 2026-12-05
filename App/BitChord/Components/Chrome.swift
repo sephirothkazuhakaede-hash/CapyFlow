@@ -61,6 +61,7 @@ struct SearchField: View {
             TextField(prompt, text: $text)
                 .focused(focus)
                 .textFieldStyle(.plain)
+                .background(Color.clear)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .submitLabel(.search)

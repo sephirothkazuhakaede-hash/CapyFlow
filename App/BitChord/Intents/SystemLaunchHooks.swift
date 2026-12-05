@@ -9,7 +9,17 @@ extension AppDelegate {
         UITableView.appearance().backgroundColor = UIColor(AppTheme.background)
         UICollectionView.appearance().backgroundColor = UIColor(AppTheme.background)
         UIScrollView.appearance().backgroundColor = UIColor(AppTheme.background)
+        UITextField.appearance().backgroundColor = .clear
+        UITextField.appearance().borderStyle = .none
         UINavigationBar.appearance().tintColor = UIColor(AppTheme.accent)
+
+        let navigationAppearance = UINavigationBarAppearance()
+        navigationAppearance.configureWithTransparentBackground()
+        navigationAppearance.backgroundColor = .clear
+        navigationAppearance.backgroundEffect = nil
+        navigationAppearance.shadowColor = .clear
+        UINavigationBar.appearance().standardAppearance = navigationAppearance
+        UINavigationBar.appearance().scrollEdgeAppearance = navigationAppearance
 
         let tabBarAppearance = UITabBarAppearance()
         tabBarAppearance.configureWithOpaqueBackground()
