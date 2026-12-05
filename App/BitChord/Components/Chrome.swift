@@ -80,7 +80,7 @@ struct SearchField: View {
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 10)
-        .background(AppTheme.creamElevated, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+        .background(AppTheme.searchFieldBackground, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
     }
 }
 

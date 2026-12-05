@@ -20,6 +20,8 @@ enum AppTheme {
     static let background = Color(red: 0xED / 255, green: 0xE0 / 255, blue: 0xFA / 255)
     static let backgroundDeep = Color(red: 0xDC / 255, green: 0xC8 / 255, blue: 0xF0 / 255)
     static let sheetBackground = Color(red: 0x4B / 255, green: 0x35 / 255, blue: 0x66 / 255)
+    static let searchFieldBackground = Color(red: 0xC8 / 255, green: 0xAE / 255, blue: 0xE2 / 255)
+    static let searchFilterBackground = Color(red: 0xB9 / 255, green: 0x98 / 255, blue: 0xD4 / 255)
 
     /// The page gutter every shelf and row lines up on (Android's `PAGE_GUTTER`).
     static let gutter: CGFloat = 16

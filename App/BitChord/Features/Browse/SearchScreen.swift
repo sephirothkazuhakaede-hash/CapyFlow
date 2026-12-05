@@ -208,7 +208,7 @@ struct SearchScreen: View {
             EmptyView()
         case .track(let song):
             // The shared row: tap, the More button, long-press → song menu, swipe → queue.
-            SongRow(song: song) { playSong(song) }
+            SongRow(song: song, titleColor: AppTheme.textPrimary) { playSong(song) }
         case .browse(let item):
             // Holding an artist does nothing, as on Android.
             BrowseResultRow(item: item, onTap: { openBrowse(item) },

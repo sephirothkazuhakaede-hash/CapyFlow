@@ -22,11 +22,11 @@ struct SearchFilterPills: View {
                         Text(BrowseStrings.filterLabel(entry))
                             .font(BrowseFont.label)
                             .lineLimit(1)
-                            .foregroundStyle(selected ? AppTheme.background : Color.primary)
+                            .foregroundStyle(selected ? AppTheme.lyricsPrimary : AppTheme.textPrimary)
                             .padding(.horizontal, 12)
                             .padding(.vertical, 6)
                             .background(
-                                selected ? Color.primary : AppTheme.creamElevated,
+                                selected ? AppTheme.cocoa : AppTheme.searchFilterBackground,
                                 // Rounded, but well short of a capsule.
                                 in: RoundedRectangle(cornerRadius: 12, style: .continuous)
                             )
@@ -92,7 +92,7 @@ struct TypeaheadSongRow: View {
         HStack(spacing: 12) {
             CroppedArtwork(raw: song.thumbnailUrl, pixels: ArtworkSize.row, width: 48)
             VStack(alignment: .leading, spacing: 2) {
-                ExplicitSongTitle(song: song, font: BrowseFont.title)
+                ExplicitSongTitle(song: song, font: BrowseFont.title, color: AppTheme.textPrimary)
                 Text(song.artist)
                     .font(BrowseFont.body)
                     .foregroundStyle(.secondary)
@@ -129,7 +129,7 @@ struct BrowseResultRow: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(item.title)
                     .font(BrowseFont.title)
-                    .foregroundStyle(.primary)
+                    .foregroundStyle(AppTheme.textPrimary)
                     .lineLimit(1)
                 Text(item.subtitle.trimmingCharacters(in: .whitespaces).isEmpty ? Self.typeLabel(item.type) : item.subtitle)
                     .font(BrowseFont.body)
@@ -177,7 +177,7 @@ struct RecentSearchRow: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(entity.title)
                     .font(BrowseFont.title)
-                    .foregroundStyle(.primary)
+                    .foregroundStyle(AppTheme.textPrimary)
                     .lineLimit(1)
                 Text(entity.subtitle.trimmingCharacters(in: .whitespaces).isEmpty ? Self.typeLabel(entity.entityType) : entity.subtitle)
                     .font(BrowseFont.body)

@@ -13,6 +13,7 @@ struct SongRow: View {
     var number: Int?
     /// Replaces the artist line (e.g. "Song • Artist • 3:20" on search results).
     var subtitle: String?
+    var titleColor: Color = AppTheme.textPrimary
     /// Whether the swipe queues the row. Off on the queue panel itself.
     var swipeToQueue = true
     let onTap: () -> Void
@@ -25,7 +26,7 @@ struct SongRow: View {
         HStack(spacing: 12) {
             leading(isCurrent: isCurrent)
             VStack(alignment: .leading, spacing: 2) {
-                ExplicitSongTitle(song: song, font: AppTheme.Typeface.title, color: isCurrent ? .accentColor : .primary)
+                ExplicitSongTitle(song: song, font: AppTheme.Typeface.title, color: isCurrent ? .accentColor : titleColor)
                 Text(subtitle ?? song.artist)
                     .font(AppTheme.Typeface.bodySmall)
                     .foregroundStyle(.secondary)
