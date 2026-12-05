@@ -92,6 +92,7 @@ struct SettingsScreen: View {
         .background { SearchFieldRedraw() }
         .navigationTitle(L10n.settings)
         .navigationBarTitleDisplayMode(.large)
+        .toolbarBackground(Color.clear, for: .navigationBar)
         .navigationDestination(isPresented: $openingSpotifyCanvas) { SpotifyCanvasSetupScreen() }
         .task {
             for await status in app.network.statusUpdates() {

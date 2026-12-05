@@ -93,8 +93,10 @@ struct ListenTogetherPage: View {
             }
         }
         .listStyle(.insetGrouped)
+        .scrollContentBackground(.hidden)
         .navigationTitle(L10n.listenTogether)
         .navigationBarTitleDisplayMode(.large)
+        .toolbarBackground(Color.clear, for: .navigationBar)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
                 ServerPing(connection: model.connection)
