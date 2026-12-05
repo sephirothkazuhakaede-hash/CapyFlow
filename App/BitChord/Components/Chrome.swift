@@ -80,54 +80,53 @@ struct SearchField: View {
     }
 }
 
-/// The toast a queue action leaves above the mini player (QueueActionNotice.kt): "Song added to
-/// queue", "Only the host can do that". It clears itself after a moment.
 private struct ClearSearchTextField: UIViewRepresentable {
     @Binding var text: String
     let prompt: String
     var focus: FocusState<Bool>.Binding
     let onSubmit: () -> Void
 
-    final class SearchInput: UITextField {
-        override func selectionRects(for range: UITextRange) -> [UITextSelectionRect] {
-            []
-        }
-    }
-
     func makeCoordinator() -> Coordinator { Coordinator(self) }
 
     func makeUIView(context: Context) -> UITextField {
-        let field = SearchInput(frame: .zero)
+        let field = UITextField(frame: .zero)
         field.delegate = context.coordinator
         field.backgroundColor = .clear
         field.layer.backgroundColor = UIColor.clear.cgColor
-        field.background = nil
-        field.disabledBackground = nil
-        field.isOpaque = false
-        field.borderStyle = .none
         field.layer.borderWidth = 0
-        field.layer.borderColor = UIColor.clear.cgColor
+        field.borderStyle = .none
+        field.isOpaque = false
         field.textColor = UIColor(AppTheme.textPrimary)
-        field.tintColor = UIColor(AppTheme.accent)
+        field.tintColor = UIColor(AppTheme.searchFieldSelection)
         field.font = UIFont.preferredFont(forTextStyle: .body)
-        field.clearButtonMode = .never
-        field.placeholder = prompt
+        field.attributedPlaceholder = NSAttributedString(
+            string: prompt,
+            attributes: [.foregroundColor: UIColor(AppTheme.textSecondary)]
+        )
         field.returnKeyType = .search
         field.autocapitalizationType = .none
         field.autocorrectionType = .no
+        field.background = nil
+        field.disabledBackground = nil
         field.addTarget(context.coordinator, action: #selector(Coordinator.textChanged(_:)), for: .editingChanged)
         return field
     }
 
     func updateUIView(_ field: UITextField, context: Context) {
         context.coordinator.parent = self
-        if field.text != text { field.text = text }
-        if focus.wrappedValue, !field.isFirstResponder { field.becomeFirstResponder() }
-        if !focus.wrappedValue, field.isFirstResponder { field.resignFirstResponder() }
+        if field.text != text, field.markedTextRange == nil { field.text = text }
+        guard focus.wrappedValue, !field.isFirstResponder, !context.coordinator.focusRequestPending else { return }
+        context.coordinator.focusRequestPending = true
+        DispatchQueue.main.async {
+            context.coordinator.focusRequestPending = false
+            guard self.focus.wrappedValue, field.window != nil, !field.isFirstResponder else { return }
+            field.becomeFirstResponder()
+        }
     }
 
     final class Coordinator: NSObject, UITextFieldDelegate {
         var parent: ClearSearchTextField
+        var focusRequestPending = false
 
         init(_ parent: ClearSearchTextField) { self.parent = parent }
 
@@ -144,6 +143,8 @@ private struct ClearSearchTextField: UIViewRepresentable {
     }
 }
 
+/// The toast a queue action leaves above the mini player (QueueActionNotice.kt): "Song added to
+/// queue", "Only the host can do that". It clears itself after a moment.
 struct QueueNoticeView: View {
     let notice: QueueNotice
 
