@@ -54,7 +54,6 @@ struct AppShell: View {
             // presented sheets included.
             .preferredColorScheme(model.settings.themeMode.colorScheme)
             .tint(AppTheme.accent)
-            .foregroundStyle(AppTheme.textPrimary)
             .background(AppTheme.background.ignoresSafeArea())
             // The in-app language (LanguageBundle): number formats and right-to-left mirroring.
             .environment(\.locale, LanguageBundle.locale)
