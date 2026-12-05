@@ -43,7 +43,7 @@
       "layers": [
         {
           "name": "wave-top",
-          "image-name": "wave-top.svg",
+          "image-name": "capyflow.png",
           "glass": true,
           "position": {
             "scale": 1,
@@ -93,7 +93,7 @@
       "layers": [
         {
           "name": "wave-middle",
-          "image-name": "wave-middle.svg",
+          "image-name": "capyflow.png",
           "glass": true,
           "position": {
             "scale": 1,
@@ -143,7 +143,7 @@
       "layers": [
         {
           "name": "wave-bottom",
-          "image-name": "wave-bottom.svg",
+          "image-name": "capyflow.png",
           "glass": true,
           "position": {
             "scale": 1,

@@ -44,13 +44,13 @@ struct LyricsOffsetSheet: View {
         VStack(spacing: 0) {
             Text(L10n.lyricsOffset)
                 .font(.system(size: titleSize, weight: .bold))
-                .foregroundStyle(.white)
+                .foregroundStyle(AppTheme.textPrimary)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.leading, 4)
                 .accessibilityAddTraits(.isHeader)
             Text(L10n.lyricsOffsetDescription)
                 .font(.subheadline)
-                .foregroundStyle(.white.opacity(0.55))
+                .foregroundStyle(AppTheme.textPrimary.opacity(0.55))
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.leading, 4)
                 .padding(.top, 3)
@@ -59,7 +59,7 @@ struct LyricsOffsetSheet: View {
             VStack(spacing: 8) {
                 Text(control.readout)
                     .font(.system(.title, design: .default, weight: .semibold).monospacedDigit())
-                    .foregroundStyle(.white)
+                    .foregroundStyle(AppTheme.textPrimary)
                     .contentTransition(.numericText(value: Double(control.offsetMs)))
                     .animation(.snappy, value: control.offsetMs)
                     .accessibilityIdentifier("lyricsOffset.readout")
@@ -71,7 +71,7 @@ struct LyricsOffsetSheet: View {
                     .accessibilityIdentifier("lyricsOffset.decrease")
                     // Android's ThinSlider; the system slider is its iOS counterpart.
                     Slider(value: Binding(get: { control.fraction }, set: { control.setFraction($0) }), in: 0...1)
-                        .tint(.white)
+                        .tint(AppTheme.accent)
                         .accessibilityLabel(L10n.lyricsOffset)
                         .accessibilityValue(control.readout)
                     OffsetStepButton(label: "+", accessibility: L10n.increaseLyricsOffset, enabled: control.canIncrease) {
@@ -83,7 +83,7 @@ struct LyricsOffsetSheet: View {
             }
             .padding(.horizontal, 12)
             .padding(.vertical, 14)
-            .background(.white.opacity(0.05), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .background(AppTheme.accent.opacity(0.05), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
 
             Button {
                 Haptics.shared.play(.tap)
@@ -91,7 +91,7 @@ struct LyricsOffsetSheet: View {
             } label: {
                 Text(L10n.lyricsOffsetReset)
                     .font(.subheadline.weight(.medium))
-                    .foregroundStyle(.white.opacity(control.canReset ? 0.8 : 0.35))
+                    .foregroundStyle(AppTheme.textPrimary.opacity(control.canReset ? 0.8 : 0.35))
                     .padding(.horizontal, 18)
                     .padding(.vertical, 9)
                     .contentShape(Capsule())
@@ -125,7 +125,7 @@ private struct OffsetStepButton: View {
         Button(action: action) {
             Text(label)
                 .font(.title2.weight(.regular))
-                .foregroundStyle(.white.opacity(enabled ? 0.85 : 0.25))
+                .foregroundStyle(AppTheme.textPrimary.opacity(enabled ? 0.85 : 0.25))
                 .frame(width: 44, height: 44)
                 .contentShape(Rectangle())
         }

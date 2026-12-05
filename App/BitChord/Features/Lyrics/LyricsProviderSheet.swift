@@ -66,7 +66,7 @@ struct LyricsProviderSheet: View {
         VStack(spacing: 0) {
             Text(L10n.chooseLyricsProvider)
                 .font(.system(size: titleSize, weight: .bold))
-                .foregroundStyle(.white)
+                .foregroundStyle(AppTheme.textPrimary)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 20)
                 .padding(.top, 22)
@@ -121,22 +121,22 @@ private struct LyricsProviderRow: View {
         } label: {
             HStack(spacing: 13) {
                 ZStack {
-                    Circle().fill(.white.opacity(row.current ? 0.16 : 0.08))
+                    Circle().fill(AppTheme.accent.opacity(row.current ? 0.16 : 0.08))
                     switch row.mark {
                     case .spinner:
-                        ProgressView().controlSize(.small).tint(.white.opacity(0.8))
+                        ProgressView().controlSize(.small).tint(AppTheme.accent.opacity(0.8))
                     case .check:
                         Image(systemName: "checkmark")
                             .font(.system(size: 16, weight: .semibold))
-                            .foregroundStyle(.white.opacity(row.current ? 1 : 0.75))
+                            .foregroundStyle(AppTheme.textPrimary.opacity(row.current ? 1 : 0.75))
                     case .cross:
                         Image(systemName: "xmark")
                             .font(.system(size: 15, weight: .semibold))
-                            .foregroundStyle(.white.opacity(0.4))
+                            .foregroundStyle(AppTheme.textPrimary.opacity(0.4))
                     case .search:
                         Image(systemName: "magnifyingglass")
                             .font(.system(size: 15, weight: .semibold))
-                            .foregroundStyle(.white.opacity(0.7))
+                            .foregroundStyle(AppTheme.textPrimary.opacity(0.7))
                     }
                 }
                 .frame(width: 40, height: 40)
@@ -144,18 +144,18 @@ private struct LyricsProviderRow: View {
                 VStack(alignment: .leading, spacing: 2) {
                     Text(row.source.label)
                         .font(.body.weight(row.current ? .semibold : .regular))
-                        .foregroundStyle(.white.opacity(row.current ? 1 : 0.85))
+                        .foregroundStyle(AppTheme.textPrimary.opacity(row.current ? 1 : 0.85))
                         .lineLimit(1)
                     Text(row.status)
                         .font(.caption.weight(.medium))
-                        .foregroundStyle(.white.opacity(row.current ? 0.7 : 0.5))
+                        .foregroundStyle(AppTheme.textPrimary.opacity(row.current ? 0.7 : 0.5))
                         .lineLimit(1)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 12)
-            .background(.white.opacity(row.current ? 0.10 : 0.05), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
+            .background(AppTheme.accent.opacity(row.current ? 0.10 : 0.05), in: RoundedRectangle(cornerRadius: 16, style: .continuous))
             .contentShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
         }
         .buttonStyle(.plain)
