@@ -60,6 +60,7 @@ struct SearchField: View {
             Image(systemName: AppSymbol.search).foregroundStyle(.secondary)
             TextField(prompt, text: $text)
                 .focused(focus)
+                .textFieldStyle(.plain)
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
                 .submitLabel(.search)
