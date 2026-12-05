@@ -6,12 +6,16 @@ import SwiftUI
 // only names the few values the app draws that iOS has no semantic colour for.
 
 enum AppTheme {
-    /// CapyFlow's warm orange accent for badges, controls, and selection states.
+    /// CapyFlow's purple palette for badges, controls, and selection states.
     static let accentRed = Color(red: 0x7A / 255, green: 0x4E / 255, blue: 0xA8 / 255)
     static let accent = Color(red: 0x8B / 255, green: 0x5C / 255, blue: 0xC7 / 255)
-    static let cream = Color(red: 0xF3 / 255, green: 0xED / 255, blue: 0xFA / 255)
-    static let creamElevated = Color(red: 0xE6 / 255, green: 0xD9 / 255, blue: 0xF2 / 255)
+    static let cream = Color(red: 0xF1 / 255, green: 0xEA / 255, blue: 0xFA / 255)
+    static let creamElevated = Color(red: 0xE2 / 255, green: 0xD4 / 255, blue: 0xF2 / 255)
     static let cocoa = Color(red: 0x4A / 255, green: 0x35 / 255, blue: 0x5C / 255)
+    static let textPrimary = Color(red: 0x5A / 255, green: 0x35 / 255, blue: 0x82 / 255)
+    static let textSecondary = Color(red: 0x7A / 255, green: 0x5C / 255, blue: 0x9B / 255)
+    static let background = Color(red: 0xE8 / 255, green: 0xDC / 255, blue: 0xF4 / 255)
+    static let backgroundDeep = Color(red: 0xD7 / 255, green: 0xC5 / 255, blue: 0xEA / 255)
 
     /// The page gutter every shelf and row lines up on (Android's `PAGE_GUTTER`).
     static let gutter: CGFloat = 16

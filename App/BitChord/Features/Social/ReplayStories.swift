@@ -304,7 +304,7 @@ private struct ReplayStoryChrome: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
                 ReplayLogo(height: 17)
                     .opacity(0.9)
-                Text(verbatim: "BitChord")
+Text(verbatim: "CapyFlow")
                     .font(.headline.weight(.bold))
                     .foregroundStyle(.white.opacity(0.9))
                     .lineLimit(1)

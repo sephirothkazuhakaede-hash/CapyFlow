@@ -20,7 +20,7 @@ struct RootView: View {
         if let model {
             AppShell(model: model)
         } else {
-            AppTheme.cream
+            AppTheme.background
                 .ignoresSafeArea()
         }
     }
@@ -33,7 +33,16 @@ struct AppShell: View {
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
-        RootTabView()
+        ZStack {
+            LinearGradient(
+                colors: [AppTheme.background, AppTheme.backgroundDeep],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
+            )
+            .ignoresSafeArea()
+
+            RootTabView()
+        }
             .id(model.languageRevision)
             .environment(model)
             .environment(model.router)
@@ -45,7 +54,8 @@ struct AppShell: View {
             // presented sheets included.
             .preferredColorScheme(model.settings.themeMode.colorScheme)
             .tint(AppTheme.accent)
-            .background(AppTheme.cream.ignoresSafeArea())
+            .foregroundStyle(AppTheme.textPrimary)
+            .background(AppTheme.background.ignoresSafeArea())
             // The in-app language (LanguageBundle): number formats and right-to-left mirroring.
             .environment(\.locale, LanguageBundle.locale)
             .environment(\.layoutDirection, LanguageBundle.layoutDirection)

@@ -1525,55 +1525,55 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verbinde BitChord mit einem Add-on-Server"
+            "value" : "Verbinde CapyFlow mit einem Add-on-Server"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Point BitChord at an addon server you host or were given a link to"
+            "value" : "Point CapyFlow at an addon server you host or were given a link to"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apunta BitChord a un servidor de complementos que alojes o te hayan compartido"
+            "value" : "Apunta CapyFlow a un servidor de complementos que alojes o te hayan compartido"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pointez BitChord vers un serveur d'extension hébergé ou partagé"
+            "value" : "Pointez CapyFlow vers un serveur d'extension hébergé ou partagé"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "חבר את BitChord לשרת תוספים"
+            "value" : "חבר את CapyFlow לשרת תוספים"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord को किसी एडऑन सर्वर से कनेक्ट करें"
+            "value" : "CapyFlow को किसी एडऑन सर्वर से कनेक्ट करें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arahkan BitChord ke server addon yang Anda miliki atau bagikan tautan"
+            "value" : "Arahkan CapyFlow ke server addon yang Anda miliki atau bagikan tautan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collega BitChord a un server di componenti aggiuntivi che gestisci o di cui hai un link"
+            "value" : "Collega CapyFlow a un server di componenti aggiuntivi che gestisci o di cui hai un link"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ホストしているかリンクを受け取ったアドオン サーバーを BitChord に指定します"
+            "value" : "ホストしているかリンクを受け取ったアドオン サーバーを CapyFlow に指定します"
           }
         },
         "pl" : {
@@ -1585,37 +1585,37 @@
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aponte o BitChord para um servidor de extensão que você hospeda ou recebeu um link"
+            "value" : "Aponte o CapyFlow para um servidor de extensão que você hospeda ou recebeu um link"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подключите BitChord к серверу плагина"
+            "value" : "Подключите CapyFlow к серверу плагина"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Point BitChord at an addon server you host or were given a link to"
+            "value" : "Point CapyFlow at an addon server you host or were given a link to"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord'u barındırdığınız veya bağlantısını aldığınız bir eklenti sunucusuna yönlendirin"
+            "value" : "CapyFlow'u barındırdığınız veya bağlantısını aldığınız bir eklenti sunucusuna yönlendirin"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trỏ BitChord tới máy chủ tiện ích bạn tự lưu trữ hoặc được chia sẻ liên kết"
+            "value" : "Trỏ CapyFlow tới máy chủ tiện ích bạn tự lưu trữ hoặc được chia sẻ liên kết"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将 BitChord 指向你自建或获取链接的插件服务器"
+            "value" : "将 CapyFlow 指向你自建或获取链接的插件服务器"
           }
         }
       }
@@ -2082,19 +2082,19 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paste the addon’s URL — either its root or its manifest.json. BitChord reads what it can search and stream, then asks it for tracks over plain HTTP."
+            "value" : "Paste the addon’s URL — either its root or its manifest.json. CapyFlow reads what it can search and stream, then asks it for tracks over plain HTTP."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pega la URL del complemento, ya sea la raíz o manifest.json. BitChord leerá qué puede buscar y reproducir."
+            "value" : "Pega la URL del complemento, ya sea la raíz o manifest.json. CapyFlow leerá qué puede buscar y reproducir."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collez l'URL de l'extension — racine ou manifest.json. BitChord lira ce qu'il peut rechercher et diffuser."
+            "value" : "Collez l'URL de l'extension — racine ou manifest.json. CapyFlow lira ce qu'il peut rechercher et diffuser."
           }
         },
         "he" : {
@@ -2118,13 +2118,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Incolla l'URL del componente aggiuntivo — radice o manifest.json. BitChord leggerà i contenuti disponibili."
+            "value" : "Incolla l'URL del componente aggiuntivo — radice o manifest.json. CapyFlow leggerà i contenuti disponibili."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アドオンの URL（ルートまたは manifest.json）を貼り付けます。BitChord が検索および再生できる曲を読み取ります。"
+            "value" : "アドオンの URL（ルートまたは manifest.json）を貼り付けます。CapyFlow が検索および再生できる曲を読み取ります。"
           }
         },
         "pl" : {
@@ -2136,37 +2136,37 @@
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cole a URL da extensão — raiz ou manifest.json. O BitChord lerá os conteúdos disponíveis."
+            "value" : "Cole a URL da extensão — raiz ou manifest.json. O CapyFlow lerá os conteúdos disponíveis."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вставьте URL плагина — корень или manifest.json. BitChord считает доступные треки."
+            "value" : "Вставьте URL плагина — корень или manifest.json. CapyFlow считает доступные треки."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paste the addon’s URL — either its root or its manifest.json. BitChord reads what it can search and stream, then asks it for tracks over plain HTTP."
+            "value" : "Paste the addon’s URL — either its root or its manifest.json. CapyFlow reads what it can search and stream, then asks it for tracks over plain HTTP."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Eklentinin URL'sini yapıştırın — kök dizin veya manifest.json. BitChord arama ve oynatma yeteneklerini okur."
+            "value" : "Eklentinin URL'sini yapıştırın — kök dizin veya manifest.json. CapyFlow arama ve oynatma yeteneklerini okur."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dán URL của tiện ích mở rộng — đường dẫn gốc hoặc manifest.json. BitChord sẽ đọc các mục có thể tìm kiếm và phát, sau đó yêu cầu bản nhạc qua giao thức HTTP tiêu chuẩn."
+            "value" : "Dán URL của tiện ích mở rộng — đường dẫn gốc hoặc manifest.json. CapyFlow sẽ đọc các mục có thể tìm kiếm và phát, sau đó yêu cầu bản nhạc qua giao thức HTTP tiêu chuẩn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "粘贴插件网址 — 根目录或 manifest.json 均可。BitChord 会读取其搜索和流式播放内容，并通过标准 HTTP 请求曲目。"
+            "value" : "粘贴插件网址 — 根目录或 manifest.json 均可。CapyFlow 会读取其搜索和流式播放内容，并通过标准 HTTP 请求曲目。"
           }
         }
       }
@@ -4595,97 +4595,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wähle die von BitChord verwendete Sprache."
+            "value" : "Wähle die von CapyFlow verwendete Sprache."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose the language used by BitChord."
+            "value" : "Choose the language used by CapyFlow."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige el idioma que usa BitChord."
+            "value" : "Elige el idioma que usa CapyFlow."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez la langue utilisée par BitChord."
+            "value" : "Choisissez la langue utilisée par CapyFlow."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "בחירת השפה שבה ישתמש BitChord."
+            "value" : "בחירת השפה שבה ישתמש CapyFlow."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord द्वारा उपयोग की जाने वाली भाषा चुनें।"
+            "value" : "CapyFlow द्वारा उपयोग की जाने वाली भाषा चुनें।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pilih bahasa yang digunakan BitChord."
+            "value" : "Pilih bahasa yang digunakan CapyFlow."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scegli la lingua usata da BitChord."
+            "value" : "Scegli la lingua usata da CapyFlow."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordで使用する言語を選択してください。"
+            "value" : "CapyFlowで使用する言語を選択してください。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wybierz język używany przez BitChord."
+            "value" : "Wybierz język używany przez CapyFlow."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escolha o idioma usado pelo BitChord."
+            "value" : "Escolha o idioma usado pelo CapyFlow."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выберите язык, используемый в BitChord."
+            "value" : "Выберите язык, используемый в CapyFlow."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เลือกภาษาที่ใช้ใน BitChord"
+            "value" : "เลือกภาษาที่ใช้ใน CapyFlow"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord tarafından kullanılan dili seçin."
+            "value" : "CapyFlow tarafından kullanılan dili seçin."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chọn ngôn ngữ sử dụng trong BitChord."
+            "value" : "Chọn ngôn ngữ sử dụng trong CapyFlow."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "选择 BitChord 使用的语言。"
+            "value" : "选择 CapyFlow 使用的语言。"
           }
         }
       }
@@ -4696,97 +4696,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord"
+            "value" : "CapyFlow"
           }
         }
       }
@@ -7193,97 +7193,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apri BitChord sul telefono per accedere"
+            "value" : "Apri CapyFlow sul telefono per accedere"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord on your phone to sign in"
+            "value" : "Open CapyFlow on your phone to sign in"
           }
         }
       }
@@ -14667,97 +14667,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auf diesem Gerät mit BitChord gezählt"
+            "value" : "Auf diesem Gerät mit CapyFlow gezählt"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Counted on this device with BitChord"
+            "value" : "Counted on this device with CapyFlow"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calculado en este dispositivo con BitChord"
+            "value" : "Calculado en este dispositivo con CapyFlow"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Calculé sur cet appareil avec BitChord"
+            "value" : "Calculé sur cet appareil avec CapyFlow"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "נספר במכשיר זה עם BitChord"
+            "value" : "נספר במכשיר זה עם CapyFlow"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "इस डिवाइस पर BitChord के साथ गिना गया"
+            "value" : "इस डिवाइस पर CapyFlow के साथ गिना गया"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dihitung di perangkat ini dengan BitChord"
+            "value" : "Dihitung di perangkat ini dengan CapyFlow"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conteggiato su questo dispositivo con BitChord"
+            "value" : "Conteggiato su questo dispositivo con CapyFlow"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordでこのデバイス内で集計"
+            "value" : "CapyFlowでこのデバイス内で集計"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Obliczono na tym urządzeniu z BitChord"
+            "value" : "Obliczono na tym urządzeniu z CapyFlow"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Contabilizado neste dispositivo com BitChord"
+            "value" : "Contabilizado neste dispositivo com CapyFlow"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Подсчитано на этом устройстве с помощью BitChord"
+            "value" : "Подсчитано на этом устройстве с помощью CapyFlow"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "นับบนอุปกรณ์นี้ด้วย BitChord"
+            "value" : "นับบนอุปกรณ์นี้ด้วย CapyFlow"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu cihazda BitChord ile sayıldı"
+            "value" : "Bu cihazda CapyFlow ile sayıldı"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Được thống kê trên thiết bị này bằng BitChord"
+            "value" : "Được thống kê trên thiết bị này bằng CapyFlow"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "由 BitChord 在此设备上统计"
+            "value" : "由 CapyFlow 在此设备上统计"
           }
         }
       }
@@ -15778,97 +15778,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord-Hörer"
+            "value" : "CapyFlow-Hörer"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord listener"
+            "value" : "CapyFlow listener"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oyente de BitChord"
+            "value" : "Oyente de CapyFlow"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Auditeur BitChord"
+            "value" : "Auditeur CapyFlow"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "מאזין BitChord"
+            "value" : "מאזין CapyFlow"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord श्रोता"
+            "value" : "CapyFlow श्रोता"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pendengar BitChord"
+            "value" : "Pendengar CapyFlow"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ascoltatore BitChord"
+            "value" : "Ascoltatore CapyFlow"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordリスナー"
+            "value" : "CapyFlowリスナー"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Słuchacz BitChord"
+            "value" : "Słuchacz CapyFlow"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvinte BitChord"
+            "value" : "Ouvinte CapyFlow"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Слушатель BitChord"
+            "value" : "Слушатель CapyFlow"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ผู้ฟัง BitChord"
+            "value" : "ผู้ฟัง CapyFlow"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord dinleyicisi"
+            "value" : "CapyFlow dinleyicisi"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Người nghe BitChord"
+            "value" : "Người nghe CapyFlow"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord 听众"
+            "value" : "CapyFlow 听众"
           }
         }
       }
@@ -17471,97 +17471,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Die Anmeldung öffnet Discords Login-Seite. Es wird nichts in BitChord eingegeben."
+            "value" : "Die Anmeldung öffnet Discords Login-Seite. Es wird nichts in CapyFlow eingegeben."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Signing in opens Discord's login page. Nothing is typed into BitChord."
+            "value" : "Signing in opens Discord's login page. Nothing is typed into CapyFlow."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El inicio de sesión abre la página de Discord. No se escribe nada dentro de BitChord."
+            "value" : "El inicio de sesión abre la página de Discord. No se escribe nada dentro de CapyFlow."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La connexion ouvre la page de connexion de Discord. Rien n'est saisi dans BitChord."
+            "value" : "La connexion ouvre la page de connexion de Discord. Rien n'est saisi dans CapyFlow."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "הכניסה פותחת את עמוד ההתחברות של דיסקורד. שום דבר אינו מוקלד ב-BitChord."
+            "value" : "הכניסה פותחת את עמוד ההתחברות של דיסקורד. שום דבר אינו מוקלד ב-CapyFlow."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "साइन इन करने पर Discord का लॉगिन पेज खुलता है। BitChord में कुछ भी टाइप नहीं किया जाता।"
+            "value" : "साइन इन करने पर Discord का लॉगिन पेज खुलता है। CapyFlow में कुछ भी टाइप नहीं किया जाता।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Masuk akan membuka halaman login Discord. Tidak ada yang diketik ke BitChord."
+            "value" : "Masuk akan membuka halaman login Discord. Tidak ada yang diketik ke CapyFlow."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'accesso apre la pagina di login di Discord. Nulla viene digitato in BitChord."
+            "value" : "L'accesso apre la pagina di login di Discord. Nulla viene digitato in CapyFlow."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ログインするとDiscordのログインページが開きます。BitChordに何かが入力されることはありません。"
+            "value" : "ログインするとDiscordのログインページが開きます。CapyFlowに何かが入力されることはありません。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Logowanie otwiera stronę logowania Discord. Nic nie jest wpisywane do BitChord."
+            "value" : "Logowanie otwiera stronę logowania Discord. Nic nie jest wpisywane do CapyFlow."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O login abre a página de login do Discord. Nada é digitado no BitChord."
+            "value" : "O login abre a página de login do Discord. Nada é digitado no CapyFlow."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Вход открывает страницу входа Discord. В BitChord ничего не вводится."
+            "value" : "Вход открывает страницу входа Discord. В CapyFlow ничего не вводится."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "การลงชื่อเข้าใช้จะเปิดหน้าเข้าสู่ระบบของ Discord ไม่มีการพิมพ์สิ่งใดลงใน BitChord"
+            "value" : "การลงชื่อเข้าใช้จะเปิดหน้าเข้าสู่ระบบของ Discord ไม่มีการพิมพ์สิ่งใดลงใน CapyFlow"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giriş yapmak Discord'un giriş sayfasını açar. BitChord'a hiçbir şey yazılmaz."
+            "value" : "Giriş yapmak Discord'un giriş sayfasını açar. CapyFlow'a hiçbir şey yazılmaz."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đăng nhập sẽ mở trang đăng nhập của Discord. Không có thông tin nào được nhập vào BitChord."
+            "value" : "Đăng nhập sẽ mở trang đăng nhập của Discord. Không có thông tin nào được nhập vào CapyFlow."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "登录会打开 Discord 的登录页面，你不会在 BitChord 中输入任何内容。"
+            "value" : "登录会打开 Discord 的登录页面，你不会在 CapyFlow 中输入任何内容。"
           }
         }
       }
@@ -22708,97 +22708,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktiviere dies nur, wenn der Akkuverbrauch von BitChord auf Uneingeschränkt gesetzt ist. Android kann die Bildwiederholrate weiterhin einschränken, wenn das Gerät heiß ist oder der Akku schwach ist."
+            "value" : "Aktiviere dies nur, wenn der Akkuverbrauch von CapyFlow auf Uneingeschränkt gesetzt ist. Android kann die Bildwiederholrate weiterhin einschränken, wenn das Gerät heiß ist oder der Akku schwach ist."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enable only if BitChord's battery use is set to Unrestricted. Android can still limit the refresh rate when the device is hot or low on power."
+            "value" : "Enable only if CapyFlow's battery use is set to Unrestricted. Android can still limit the refresh rate when the device is hot or low on power."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Actívalo solo si el uso de batería de BitChord está configurado como Sin restricciones. Android aún puede limitar la frecuencia si el dispositivo está caliente o tiene poca batería."
+            "value" : "Actívalo solo si el uso de batería de CapyFlow está configurado como Sin restricciones. Android aún puede limitar la frecuencia si el dispositivo está caliente o tiene poca batería."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Activez-le seulement si l'utilisation de la batterie de BitChord est réglée sur Illimitée. Android peut tout de même limiter le taux de rafraîchissement lorsque l'appareil est chaud ou en manque d'énergie."
+            "value" : "Activez-le seulement si l'utilisation de la batterie de CapyFlow est réglée sur Illimitée. Android peut tout de même limiter le taux de rafraîchissement lorsque l'appareil est chaud ou en manque d'énergie."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "הפעל רק אם השימוש בסוללה של BitChord מוגדר ללא הגבלה. אנדרואיד עדיין יכולה להגביל את קצב הרענון כשהמכשיר חם או כשהסוללה חלשה."
+            "value" : "הפעל רק אם השימוש בסוללה של CapyFlow מוגדר ללא הגבלה. אנדרואיד עדיין יכולה להגביל את קצב הרענון כשהמכשיר חם או כשהסוללה חלשה."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "इसे तभी चालू करें जब BitChord की बैटरी उपयोग सेटिंग “अप्रतिबंधित” पर हो। डिवाइस गर्म होने या पावर कम होने पर Android फिर भी रिफ़्रेश रेट सीमित कर सकता है।"
+            "value" : "इसे तभी चालू करें जब CapyFlow की बैटरी उपयोग सेटिंग “अप्रतिबंधित” पर हो। डिवाइस गर्म होने या पावर कम होने पर Android फिर भी रिफ़्रेश रेट सीमित कर सकता है।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aktifkan hanya jika penggunaan baterai BitChord diatur ke Tidak Dibatasi. Android tetap dapat membatasi refresh rate saat perangkat panas atau baterai lemah."
+            "value" : "Aktifkan hanya jika penggunaan baterai CapyFlow diatur ke Tidak Dibatasi. Android tetap dapat membatasi refresh rate saat perangkat panas atau baterai lemah."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Attivala solo se l'uso della batteria di BitChord è impostato su Illimitato. Android può comunque limitare la frequenza di aggiornamento quando il dispositivo è caldo o ha poca batteria."
+            "value" : "Attivala solo se l'uso della batteria di CapyFlow è impostato su Illimitato. Android può comunque limitare la frequenza di aggiornamento quando il dispositivo è caldo o ha poca batteria."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordのバッテリー使用が「制限なし」に設定されている場合のみ有効にしてください。デバイスが熱くなったり電力が少なくなったりすると、Androidがリフレッシュレートを制限することがあります。"
+            "value" : "CapyFlowのバッテリー使用が「制限なし」に設定されている場合のみ有効にしてください。デバイスが熱くなったり電力が少なくなったりすると、Androidがリフレッシュレートを制限することがあります。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Włącz tylko wtedy, gdy użycie baterii przez BitChord jest ustawione na Bez ograniczeń. Android nadal może ograniczyć częstotliwość odświeżania, gdy urządzenie jest gorące lub ma mało energii."
+            "value" : "Włącz tylko wtedy, gdy użycie baterii przez CapyFlow jest ustawione na Bez ograniczeń. Android nadal może ograniczyć częstotliwość odświeżania, gdy urządzenie jest gorące lub ma mało energii."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ative apenas se o uso de bateria do BitChord estiver definido como Irrestrito. O Android ainda pode limitar a taxa de atualização quando o dispositivo estiver quente ou com pouca bateria."
+            "value" : "Ative apenas se o uso de bateria do CapyFlow estiver definido como Irrestrito. O Android ainda pode limitar a taxa de atualização quando o dispositivo estiver quente ou com pouca bateria."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Включайте только если для использования батареи BitChord установлено значение «Без ограничений». Android всё равно может ограничивать частоту обновления, если устройство нагревается или заряд низкий."
+            "value" : "Включайте только если для использования батареи CapyFlow установлено значение «Без ограничений». Android всё равно может ограничивать частоту обновления, если устройство нагревается или заряд низкий."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดใช้งานเฉพาะเมื่อการใช้แบตเตอรี่ของ BitChord ตั้งเป็นไม่จำกัด Android ยังสามารถจำกัดอัตรารีเฟรชเมื่ออุปกรณ์ร้อนหรือแบตเตอรี่ต่ำ"
+            "value" : "เปิดใช้งานเฉพาะเมื่อการใช้แบตเตอรี่ของ CapyFlow ตั้งเป็นไม่จำกัด Android ยังสามารถจำกัดอัตรารีเฟรชเมื่ออุปกรณ์ร้อนหรือแบตเตอรี่ต่ำ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yalnızca BitChord'un pil kullanımı Sınırsız olarak ayarlıysa etkinleştirin. Cihaz ısındığında veya pil azaldığında Android yine de yenileme hızını sınırlayabilir."
+            "value" : "Yalnızca CapyFlow'un pil kullanımı Sınırsız olarak ayarlıysa etkinleştirin. Cihaz ısındığında veya pil azaldığında Android yine de yenileme hızını sınırlayabilir."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chỉ bật nếu mức sử dụng pin của BitChord được đặt thành Không hạn chế. Android vẫn có thể giới hạn tần số quét khi thiết bị nóng hoặc pin yếu."
+            "value" : "Chỉ bật nếu mức sử dụng pin của CapyFlow được đặt thành Không hạn chế. Android vẫn có thể giới hạn tần số quét khi thiết bị nóng hoặc pin yếu."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "仅当 BitChord 的电量使用设置为“不受限制”时才启用。设备发热或电量不足时，Android 仍可能限制刷新率。"
+            "value" : "仅当 CapyFlow 的电量使用设置为“不受限制”时才启用。设备发热或电量不足时，Android 仍可能限制刷新率。"
           }
         }
       }
@@ -26849,97 +26849,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Shapes the sound inside BitChord, before it reaches the system."
+            "value" : "Shapes the sound inside CapyFlow, before it reaches the system."
           }
         }
       }
@@ -29893,7 +29893,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Writes what BitChord does to a file on this device, to help find bugs. Turning it off deletes the file."
+            "value" : "Writes what CapyFlow does to a file on this device, to help find bugs. Turning it off deletes the file."
           }
         }
       }
@@ -30262,97 +30262,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stelle zuerst den Akkuverbrauch von BitChord auf Uneingeschränkt. Höhere Bildwiederholraten verbrauchen mehr Akku, CPU und GPU und können dein Gerät erwärmen."
+            "value" : "Stelle zuerst den Akkuverbrauch von CapyFlow auf Uneingeschränkt. Höhere Bildwiederholraten verbrauchen mehr Akku, CPU und GPU und können dein Gerät erwärmen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "First set BitChord's battery usage to Unrestricted. Higher refresh rates use more battery, CPU and GPU, and may warm your device."
+            "value" : "First set CapyFlow's battery usage to Unrestricted. Higher refresh rates use more battery, CPU and GPU, and may warm your device."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Primero configura el uso de batería de BitChord como Sin restricciones. Las frecuencias altas usan más batería, CPU y GPU, y pueden calentar el dispositivo."
+            "value" : "Primero configura el uso de batería de CapyFlow como Sin restricciones. Las frecuencias altas usan más batería, CPU y GPU, y pueden calentar el dispositivo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Réglez d'abord l'utilisation de la batterie de BitChord sur Illimitée. Des taux de rafraîchissement plus élevés consomment plus de batterie, de CPU et de GPU, et peuvent faire chauffer votre appareil."
+            "value" : "Réglez d'abord l'utilisation de la batterie de CapyFlow sur Illimitée. Des taux de rafraîchissement plus élevés consomment plus de batterie, de CPU et de GPU, et peuvent faire chauffer votre appareil."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "תחילה הגדר את השימוש בסוללה של BitChord ללא הגבלה. קצבי רענון גבוהים צורכים יותר סוללה, מעבד ומאיץ גרפי, ועשויים לחמם את המכשיר."
+            "value" : "תחילה הגדר את השימוש בסוללה של CapyFlow ללא הגבלה. קצבי רענון גבוהים צורכים יותר סוללה, מעבד ומאיץ גרפי, ועשויים לחמם את המכשיר."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "पहले BitChord की बैटरी उपयोग सेटिंग को “अप्रतिबंधित” पर सेट करें। ज़्यादा रिफ़्रेश रेट ज़्यादा बैटरी, CPU और GPU इस्तेमाल करते हैं, और इससे आपका डिवाइस गर्म हो सकता है।"
+            "value" : "पहले CapyFlow की बैटरी उपयोग सेटिंग को “अप्रतिबंधित” पर सेट करें। ज़्यादा रिफ़्रेश रेट ज़्यादा बैटरी, CPU और GPU इस्तेमाल करते हैं, और इससे आपका डिवाइस गर्म हो सकता है।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Atur dulu penggunaan baterai BitChord ke Tidak Dibatasi. Refresh rate yang lebih tinggi menggunakan lebih banyak baterai, CPU, dan GPU, serta dapat membuat perangkat Anda menjadi hangat."
+            "value" : "Atur dulu penggunaan baterai CapyFlow ke Tidak Dibatasi. Refresh rate yang lebih tinggi menggunakan lebih banyak baterai, CPU, dan GPU, serta dapat membuat perangkat Anda menjadi hangat."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Imposta prima l'uso della batteria di BitChord su Illimitato. Frequenze di aggiornamento più alte usano più batteria, CPU e GPU e possono scaldare il dispositivo."
+            "value" : "Imposta prima l'uso della batteria di CapyFlow su Illimitato. Frequenze di aggiornamento più alte usano più batteria, CPU e GPU e possono scaldare il dispositivo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "まずBitChordのバッテリー使用を「制限なし」に設定してください。リフレッシュレートを上げるとバッテリー、CPU、GPUの消費が増え、デバイスが熱くなることがあります。"
+            "value" : "まずCapyFlowのバッテリー使用を「制限なし」に設定してください。リフレッシュレートを上げるとバッテリー、CPU、GPUの消費が増え、デバイスが熱くなることがあります。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Najpierw ustaw użycie baterii przez BitChord na Bez ograniczeń. Wyższe częstotliwości odświeżania zużywają więcej baterii, procesora i układu graficznego oraz mogą nagrzewać urządzenie."
+            "value" : "Najpierw ustaw użycie baterii przez CapyFlow na Bez ograniczeń. Wyższe częstotliwości odświeżania zużywają więcej baterii, procesora i układu graficznego oraz mogą nagrzewać urządzenie."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Primeiro, defina o uso da bateria do BitChord como Irrestrito. Taxas de atualização mais altas usam mais bateria, CPU e GPU, e podem aquecer seu dispositivo."
+            "value" : "Primeiro, defina o uso da bateria do CapyFlow como Irrestrito. Taxas de atualização mais altas usam mais bateria, CPU e GPU, e podem aquecer seu dispositivo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сначала установите для использования батареи BitChord значение «Без ограничений». Более высокая частота обновления расходует больше заряда батареи, ресурсов процессора и графического процессора и может нагревать устройство."
+            "value" : "Сначала установите для использования батареи CapyFlow значение «Без ограничений». Более высокая частота обновления расходует больше заряда батареи, ресурсов процессора и графического процессора и может нагревать устройство."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ตั้งค่าการใช้แบตเตอรี่ของ BitChord เป็นไม่จำกัดก่อน อัตรารีเฟรชที่สูงขึ้นใช้แบตเตอรี่ CPU และ GPU มากขึ้น และอาจทำให้อุปกรณ์ร้อนขึ้น"
+            "value" : "ตั้งค่าการใช้แบตเตอรี่ของ CapyFlow เป็นไม่จำกัดก่อน อัตรารีเฟรชที่สูงขึ้นใช้แบตเตอรี่ CPU และ GPU มากขึ้น และอาจทำให้อุปกรณ์ร้อนขึ้น"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Önce BitChord'un pil kullanımını Sınırsız olarak ayarlayın. Daha yüksek yenileme hızları daha fazla pil, CPU ve GPU kullanır ve cihazınızı ısıtabilir."
+            "value" : "Önce CapyFlow'un pil kullanımını Sınırsız olarak ayarlayın. Daha yüksek yenileme hızları daha fazla pil, CPU ve GPU kullanır ve cihazınızı ısıtabilir."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trước tiên hãy đặt mức sử dụng pin của BitChord thành Không hạn chế. Tần số quét cao hơn sử dụng nhiều pin, CPU và GPU hơn, đồng thời có thể làm thiết bị ấm lên."
+            "value" : "Trước tiên hãy đặt mức sử dụng pin của CapyFlow thành Không hạn chế. Tần số quét cao hơn sử dụng nhiều pin, CPU và GPU hơn, đồng thời có thể làm thiết bị ấm lên."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请先将 BitChord 的电量使用设置为“不受限制”。更高的刷新率会消耗更多电量、CPU 和 GPU 资源，并可能使设备发热。"
+            "value" : "请先将 CapyFlow 的电量使用设置为“不受限制”。更高的刷新率会消耗更多电量、CPU 和 GPU 资源，并可能使设备发热。"
           }
         }
       }
@@ -42764,97 +42764,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Party läuft auf dem offiziellen BitChord-Server.\n\nMöchtest du zurück zum offiziellen Server wechseln und der Party %1$@ beitreten?"
+            "value" : "Diese Party läuft auf dem offiziellen CapyFlow-Server.\n\nMöchtest du zurück zum offiziellen Server wechseln und der Party %1$@ beitreten?"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This party is hosted on the official BitChord server.\n\nDo you want to switch back to the official server and join party %1$@?"
+            "value" : "This party is hosted on the official CapyFlow server.\n\nDo you want to switch back to the official server and join party %1$@?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta fiesta está alojada en el servidor oficial de BitChord.\n\n¿Quieres volver al servidor oficial y unirte a la fiesta %1$@?"
+            "value" : "Esta fiesta está alojada en el servidor oficial de CapyFlow.\n\n¿Quieres volver al servidor oficial y unirte a la fiesta %1$@?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cette session est hébergée sur le serveur officiel de BitChord.\n\nVeux-tu revenir au serveur officiel et rejoindre la session %1$@ ?"
+            "value" : "Cette session est hébergée sur le serveur officiel de CapyFlow.\n\nVeux-tu revenir au serveur officiel et rejoindre la session %1$@ ?"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "המסיבה הזו מתארחת בשרת הרשמי של BitChord.\n\nלחזור לשרת הרשמי ולהצטרף למסיבה %1$@?"
+            "value" : "המסיבה הזו מתארחת בשרת הרשמי של CapyFlow.\n\nלחזור לשרת הרשמי ולהצטרף למסיבה %1$@?"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "यह पार्टी BitChord के आधिकारिक सर्वर पर चल रही है।\n\nक्या आप आधिकारिक सर्वर पर लौटकर पार्टी %1$@ में शामिल होना चाहते हैं?"
+            "value" : "यह पार्टी CapyFlow के आधिकारिक सर्वर पर चल रही है।\n\nक्या आप आधिकारिक सर्वर पर लौटकर पार्टी %1$@ में शामिल होना चाहते हैं?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pesta ini di-host di server resmi BitChord.\n\nMau kembali ke server resmi dan ikut pesta %1$@?"
+            "value" : "Pesta ini di-host di server resmi CapyFlow.\n\nMau kembali ke server resmi dan ikut pesta %1$@?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo party è ospitato sul server ufficiale di BitChord.\n\nVuoi tornare al server ufficiale ed entrare nel party %1$@?"
+            "value" : "Questo party è ospitato sul server ufficiale di CapyFlow.\n\nVuoi tornare al server ufficiale ed entrare nel party %1$@?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このパーティーはBitChord公式サーバーでホストされています。\n\n公式サーバーに戻して、パーティー %1$@ に参加しますか？"
+            "value" : "このパーティーはCapyFlow公式サーバーでホストされています。\n\n公式サーバーに戻して、パーティー %1$@ に参加しますか？"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ta impreza działa na oficjalnym serwerze BitChord.\n\nCzy chcesz wrócić na oficjalny serwer i dołączyć do imprezy %1$@?"
+            "value" : "Ta impreza działa na oficjalnym serwerze CapyFlow.\n\nCzy chcesz wrócić na oficjalny serwer i dołączyć do imprezy %1$@?"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Esta festa está hospedada no servidor oficial do BitChord.\n\nQuer voltar ao servidor oficial e entrar na festa %1$@?"
+            "value" : "Esta festa está hospedada no servidor oficial do CapyFlow.\n\nQuer voltar ao servidor oficial e entrar na festa %1$@?"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Эта вечеринка размещена на официальном сервере BitChord.\n\nВернуться на официальный сервер и присоединиться к вечеринке %1$@?"
+            "value" : "Эта вечеринка размещена на официальном сервере CapyFlow.\n\nВернуться на официальный сервер и присоединиться к вечеринке %1$@?"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ปาร์ตี้นี้โฮสต์อยู่บนเซิร์ฟเวอร์ทางการของ BitChord\n\nต้องการกลับไปใช้เซิร์ฟเวอร์ทางการและเข้าร่วมปาร์ตี้ %1$@ หรือไม่"
+            "value" : "ปาร์ตี้นี้โฮสต์อยู่บนเซิร์ฟเวอร์ทางการของ CapyFlow\n\nต้องการกลับไปใช้เซิร์ฟเวอร์ทางการและเข้าร่วมปาร์ตี้ %1$@ หรือไม่"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu parti resmi BitChord sunucusunda barındırılıyor.\n\nResmi sunucuya geri dönüp %1$@ partisine katılmak istiyor musun?"
+            "value" : "Bu parti resmi CapyFlow sunucusunda barındırılıyor.\n\nResmi sunucuya geri dönüp %1$@ partisine katılmak istiyor musun?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This party is hosted on the official BitChord server.\n\nDo you want to switch back to the official server and join party %1$@?"
+            "value" : "This party is hosted on the official CapyFlow server.\n\nDo you want to switch back to the official server and join party %1$@?"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此派对托管在 BitChord 官方服务器上。\n\n要切换回官方服务器并加入派对 %1$@ 吗？"
+            "value" : "此派对托管在 CapyFlow 官方服务器上。\n\n要切换回官方服务器并加入派对 %1$@ 吗？"
           }
         }
       }
@@ -44986,97 +44986,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hör mit mir auf BitChord – Party-Code %1$@"
+            "value" : "Hör mit mir auf CapyFlow – Party-Code %1$@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listen with me on BitChord — party code %1$@"
+            "value" : "Listen with me on CapyFlow — party code %1$@"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escucha conmigo en BitChord — código de fiesta %1$@"
+            "value" : "Escucha conmigo en CapyFlow — código de fiesta %1$@"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Écoute avec moi sur BitChord — code de session %1$@"
+            "value" : "Écoute avec moi sur CapyFlow — code de session %1$@"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "תאזינו איתי ב-BitChord — קוד מסיבה %1$@"
+            "value" : "תאזינו איתי ב-CapyFlow — קוד מסיבה %1$@"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord पर मेरे साथ सुनो — पार्टी कोड %1$@"
+            "value" : "CapyFlow पर मेरे साथ सुनो — पार्टी कोड %1$@"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dengarkan bareng aku di BitChord — kode pesta %1$@"
+            "value" : "Dengarkan bareng aku di CapyFlow — kode pesta %1$@"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ascolta con me su BitChord — codice party %1$@"
+            "value" : "Ascolta con me su CapyFlow — codice party %1$@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord で一緒に聴こう — パーティーコード %1$@"
+            "value" : "CapyFlow で一緒に聴こう — パーティーコード %1$@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posłuchaj ze mną w BitChord — kod imprezy %1$@"
+            "value" : "Posłuchaj ze mną w CapyFlow — kod imprezy %1$@"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouça comigo no BitChord — código da festa %1$@"
+            "value" : "Ouça comigo no CapyFlow — código da festa %1$@"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Слушай со мной в BitChord — код вечеринки %1$@"
+            "value" : "Слушай со мной в CapyFlow — код вечеринки %1$@"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "มาฟังกับฉันใน BitChord — รหัสปาร์ตี้ %1$@"
+            "value" : "มาฟังกับฉันใน CapyFlow — รหัสปาร์ตี้ %1$@"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord’da benimle dinle — parti kodu %1$@"
+            "value" : "CapyFlow’da benimle dinle — parti kodu %1$@"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listen with me on BitChord — party code %1$@"
+            "value" : "Listen with me on CapyFlow — party code %1$@"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在 BitChord 上和我一起听 — 派对代码 %1$@"
+            "value" : "在 CapyFlow 上和我一起听 — 派对代码 %1$@"
           }
         }
       }
@@ -68599,97 +68599,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Höre etwas mehr, und BitChord verwandelt deinen Verlauf in ein Replay."
+            "value" : "Höre etwas mehr, und CapyFlow verwandelt deinen Verlauf in ein Replay."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listen a little more and BitChord will turn your history into a Replay."
+            "value" : "Listen a little more and CapyFlow will turn your history into a Replay."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escucha un poco más y BitChord convertirá tu historial en un Replay."
+            "value" : "Escucha un poco más y CapyFlow convertirá tu historial en un Replay."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Écoutez encore un peu et BitChord transformera votre historique en Replay."
+            "value" : "Écoutez encore un peu et CapyFlow transformera votre historique en Replay."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "האזן קצת יותר ו-BitChord יהפוך את ההיסטוריה שלך ל-Replay."
+            "value" : "האזן קצת יותר ו-CapyFlow יהפוך את ההיסטוריה שלך ל-Replay."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "थोड़ा और सुनें और BitChord आपके इतिहास को एक Replay में बदल देगा।"
+            "value" : "थोड़ा और सुनें और CapyFlow आपके इतिहास को एक Replay में बदल देगा।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dengarkan sedikit lebih banyak dan BitChord akan mengubah riwayat Anda menjadi Replay."
+            "value" : "Dengarkan sedikit lebih banyak dan CapyFlow akan mengubah riwayat Anda menjadi Replay."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ascolta ancora un po' e BitChord trasformerà la tua cronologia in un Replay."
+            "value" : "Ascolta ancora un po' e CapyFlow trasformerà la tua cronologia in un Replay."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "もう少し聴くと、BitChordがあなたの履歴からReplayを作成します。"
+            "value" : "もう少し聴くと、CapyFlowがあなたの履歴からReplayを作成します。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Posłuchaj trochę więcej, a BitChord przekształci twoją historię w Replay."
+            "value" : "Posłuchaj trochę więcej, a CapyFlow przekształci twoją historię w Replay."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouça um pouco mais e o BitChord criará um Replay."
+            "value" : "Ouça um pouco mais e o CapyFlow criará um Replay."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Слушайте немного больше, и BitChord превратит вашу историю в Replay."
+            "value" : "Слушайте немного больше, и CapyFlow превратит вашу историю в Replay."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ฟังเพลงเพิ่มอีกนิด แล้ว BitChord จะเปลี่ยนประวัติการฟังของคุณให้เป็น Replay"
+            "value" : "ฟังเพลงเพิ่มอีกนิด แล้ว CapyFlow จะเปลี่ยนประวัติการฟังของคุณให้เป็น Replay"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Biraz daha dinle, BitChord geçmişini bir Replay'e dönüştürsün."
+            "value" : "Biraz daha dinle, CapyFlow geçmişini bir Replay'e dönüştürsün."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hãy nghe thêm một chút và BitChord sẽ biến lịch sử nghe của bạn thành bản tóm tắt Replay."
+            "value" : "Hãy nghe thêm một chút và CapyFlow sẽ biến lịch sử nghe của bạn thành bản tóm tắt Replay."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "再多听一会儿，BitChord 就会把你的收听记录变成一份 Replay。"
+            "value" : "再多听一会儿，CapyFlow 就会把你的收听记录变成一份 Replay。"
           }
         }
       }
@@ -73435,97 +73435,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Music/BitChord gespeichert"
+            "value" : "In Music/CapyFlow gespeichert"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Saved to Music/BitChord"
+            "value" : "Saved to Music/CapyFlow"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Guardada en Music/BitChord"
+            "value" : "Guardada en Music/CapyFlow"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Enregistrée dans Musique/BitChord"
+            "value" : "Enregistrée dans Musique/CapyFlow"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "נשמר ב-Music/BitChord"
+            "value" : "נשמר ב-Music/CapyFlow"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Music/BitChord में सेव किया गया"
+            "value" : "Music/CapyFlow में सेव किया गया"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Disimpan ke Music/BitChord"
+            "value" : "Disimpan ke Music/CapyFlow"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salvato in Musica/BitChord"
+            "value" : "Salvato in Musica/CapyFlow"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Music/BitChordに保存済み"
+            "value" : "Music/CapyFlowに保存済み"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisano w Music/BitChord"
+            "value" : "Zapisano w Music/CapyFlow"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salvo em Música/BitChord"
+            "value" : "Salvo em Música/CapyFlow"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сохранено в Музыка/BitChord"
+            "value" : "Сохранено в Музыка/CapyFlow"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "บันทึกลง Music/BitChord แล้ว"
+            "value" : "บันทึกลง Music/CapyFlow แล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Müzik/BitChord klasörüne kaydedildi"
+            "value" : "Müzik/CapyFlow klasörüne kaydedildi"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã lưu vào Music/BitChord"
+            "value" : "Đã lưu vào Music/CapyFlow"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已保存到 Music/BitChord"
+            "value" : "已保存到 Music/CapyFlow"
           }
         }
       }
@@ -82929,97 +82929,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verbinde BitChord mit einem freigegebenen Musikordner – einem NAS oder einer Windows-Freigabe per SMB."
+            "value" : "Verbinde CapyFlow mit einem freigegebenen Musikordner – einem NAS oder einer Windows-Freigabe per SMB."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Point BitChord at a shared music folder — a NAS or Windows share speaking SMB."
+            "value" : "Point CapyFlow at a shared music folder — a NAS or Windows share speaking SMB."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conecta BitChord a una carpeta de música compartida: un NAS o una carpeta compartida de Windows por SMB."
+            "value" : "Conecta CapyFlow a una carpeta de música compartida: un NAS o una carpeta compartida de Windows por SMB."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relie BitChord à un dossier de musique partagé : un NAS ou un partage Windows via SMB."
+            "value" : "Relie CapyFlow à un dossier de musique partagé : un NAS ou un partage Windows via SMB."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "כוונו את BitChord לתיקיית מוזיקה משותפת — NAS או שיתוף Windows דרך SMB."
+            "value" : "כוונו את CapyFlow לתיקיית מוזיקה משותפת — NAS או שיתוף Windows דרך SMB."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord को किसी शेयर किए गए संगीत फ़ोल्डर से जोड़ें — SMB वाला कोई NAS या Windows शेयर।"
+            "value" : "CapyFlow को किसी शेयर किए गए संगीत फ़ोल्डर से जोड़ें — SMB वाला कोई NAS या Windows शेयर।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arahkan BitChord ke folder musik bersama — NAS atau folder berbagi Windows lewat SMB."
+            "value" : "Arahkan CapyFlow ke folder musik bersama — NAS atau folder berbagi Windows lewat SMB."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collega BitChord a una cartella musicale condivisa: un NAS o una condivisione Windows via SMB."
+            "value" : "Collega CapyFlow a una cartella musicale condivisa: un NAS o una condivisione Windows via SMB."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordを共有の音楽フォルダーに接続します — SMB対応のNASやWindows共有を使えます。"
+            "value" : "CapyFlowを共有の音楽フォルダーに接続します — SMB対応のNASやWindows共有を使えます。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wskaż BitChord udostępniony folder z muzyką – NAS lub udział Windows przez SMB."
+            "value" : "Wskaż CapyFlow udostępniony folder z muzyką – NAS lub udział Windows przez SMB."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conecte o BitChord a uma pasta de música compartilhada: um NAS ou compartilhamento do Windows via SMB."
+            "value" : "Conecte o CapyFlow a uma pasta de música compartilhada: um NAS ou compartilhamento do Windows via SMB."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Укажите BitChord общую музыкальную папку — NAS или общую папку Windows по SMB."
+            "value" : "Укажите CapyFlow общую музыкальную папку — NAS или общую папку Windows по SMB."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เชื่อม BitChord กับโฟลเดอร์เพลงที่แชร์ — NAS หรือโฟลเดอร์แชร์ของ Windows ผ่าน SMB"
+            "value" : "เชื่อม CapyFlow กับโฟลเดอร์เพลงที่แชร์ — NAS หรือโฟลเดอร์แชร์ของ Windows ผ่าน SMB"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord'u paylaşılan bir müzik klasörüne yönlendir — SMB kullanan bir NAS ya da Windows paylaşımı."
+            "value" : "CapyFlow'u paylaşılan bir müzik klasörüne yönlendir — SMB kullanan bir NAS ya da Windows paylaşımı."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trỏ BitChord tới thư mục nhạc chia sẻ — NAS hoặc máy Windows hỗ trợ SMB."
+            "value" : "Trỏ CapyFlow tới thư mục nhạc chia sẻ — NAS hoặc máy Windows hỗ trợ SMB."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将 BitChord 指向一个共享音乐文件夹 — 支持 SMB 的 NAS 或 Windows 共享。"
+            "value" : "将 CapyFlow 指向一个共享音乐文件夹 — 支持 SMB 的 NAS 或 Windows 共享。"
           }
         }
       }
@@ -87806,97 +87806,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord konnte diesen Link nicht erkennen"
+            "value" : "CapyFlow konnte diesen Link nicht erkennen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord could not tell what that link is"
+            "value" : "CapyFlow could not tell what that link is"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord no pudo reconocer ese enlace"
+            "value" : "CapyFlow no pudo reconocer ese enlace"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord n'a pas reconnu ce lien"
+            "value" : "CapyFlow n'a pas reconnu ce lien"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord לא זיהה את הקישור הזה"
+            "value" : "CapyFlow לא זיהה את הקישור הזה"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord इस लिंक को पहचान नहीं सका"
+            "value" : "CapyFlow इस लिंक को पहचान नहीं सका"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord tidak mengenali tautan tersebut"
+            "value" : "CapyFlow tidak mengenali tautan tersebut"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord non riconosce questo link"
+            "value" : "CapyFlow non riconosce questo link"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord はそのリンクを認識できませんでした"
+            "value" : "CapyFlow はそのリンクを認識できませんでした"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord nie rozpoznał tego linku"
+            "value" : "CapyFlow nie rozpoznał tego linku"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O BitChord não reconheceu esse link"
+            "value" : "O CapyFlow não reconheceu esse link"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord не удалось распознать ссылку"
+            "value" : "CapyFlow не удалось распознать ссылку"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord could not tell what that link is"
+            "value" : "CapyFlow could not tell what that link is"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord bu bağlantıyı tanıyamadı"
+            "value" : "CapyFlow bu bağlantıyı tanıyamadı"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord không nhận dạng được liên kết đó"
+            "value" : "CapyFlow không nhận dạng được liên kết đó"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord 无法识别该链接"
+            "value" : "CapyFlow 无法识别该链接"
           }
         }
       }
@@ -88109,97 +88109,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn eine Quelle einen Titel nicht hat oder nicht erreichbar ist, versucht BitChord die nächste. Quellen über YouTube können dessen Aufnahme ersetzen, wenn sie eine bessere Version liefern."
+            "value" : "Wenn eine Quelle einen Titel nicht hat oder nicht erreichbar ist, versucht CapyFlow die nächste. Quellen über YouTube können dessen Aufnahme ersetzen, wenn sie eine bessere Version liefern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "If a source does not have a track or cannot be reached, BitChord tries the next one. Sources above YouTube can replace its recording when they return a better version."
+            "value" : "If a source does not have a track or cannot be reached, CapyFlow tries the next one. Sources above YouTube can replace its recording when they return a better version."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si una fuente no tiene una canción o no responde, BitChord prueba la siguiente. Las fuentes situadas antes de YouTube pueden reemplazar su grabación si devuelven una versión mejor."
+            "value" : "Si una fuente no tiene una canción o no responde, CapyFlow prueba la siguiente. Las fuentes situadas antes de YouTube pueden reemplazar su grabación si devuelven una versión mejor."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Si une source n'a pas un titre ou est inaccessible, BitChord essaie la suivante. Les sources situées au-dessus de YouTube peuvent remplacer son enregistrement lorsqu'elles renvoient une meilleure version."
+            "value" : "Si une source n'a pas un titre ou est inaccessible, CapyFlow essaie la suivante. Les sources situées au-dessus de YouTube peuvent remplacer son enregistrement lorsqu'elles renvoient une meilleure version."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "אם למקור אין רצועה, BitChord מנסה את הבא. מקורות מעל YouTube יכולים להחליפו כשהם מוצאים גרסה טובה יותר."
+            "value" : "אם למקור אין רצועה, CapyFlow מנסה את הבא. מקורות מעל YouTube יכולים להחליפו כשהם מוצאים גרסה טובה יותר."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "अगर किसी स्रोत के पास कोई ट्रैक नहीं है या उस तक पहुंचा नहीं जा सकता, तो BitChord अगला स्रोत आज़माता है। YouTube से ऊपर के स्रोत बेहतर वर्शन मिलने पर उसकी रिकॉर्डिंग बदल सकते हैं।"
+            "value" : "अगर किसी स्रोत के पास कोई ट्रैक नहीं है या उस तक पहुंचा नहीं जा सकता, तो CapyFlow अगला स्रोत आज़माता है। YouTube से ऊपर के स्रोत बेहतर वर्शन मिलने पर उसकी रिकॉर्डिंग बदल सकते हैं।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jika suatu sumber tidak memiliki trek atau tidak dapat dijangkau, BitChord mencoba sumber berikutnya. Sumber di atas YouTube dapat menggantikan rekamannya saat menghasilkan versi yang lebih baik."
+            "value" : "Jika suatu sumber tidak memiliki trek atau tidak dapat dijangkau, CapyFlow mencoba sumber berikutnya. Sumber di atas YouTube dapat menggantikan rekamannya saat menghasilkan versi yang lebih baik."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se una sorgente non ha un brano o non è raggiungibile, BitChord prova la successiva. Le sorgenti sopra YouTube possono sostituire la sua registrazione quando restituiscono una versione migliore."
+            "value" : "Se una sorgente non ha un brano o non è raggiungibile, CapyFlow prova la successiva. Le sorgenti sopra YouTube possono sostituire la sua registrazione quando restituiscono una versione migliore."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ソースにトラックがない、またはアクセスできない場合、BitChordは次のソースを試します。YouTubeより上のソースは、より良いバージョンが見つかった場合にその録音を置き換えられます。"
+            "value" : "ソースにトラックがない、またはアクセスできない場合、CapyFlowは次のソースを試します。YouTubeより上のソースは、より良いバージョンが見つかった場合にその録音を置き換えられます。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeśli źródło nie ma utworu lub jest niedostępne, BitChord próbuje następne. Źródła przed YouTube mogą je zastąpić, gdy znajdą lepszą wersję."
+            "value" : "Jeśli źródło nie ma utworu lub jest niedostępne, CapyFlow próbuje następne. Źródła przed YouTube mogą je zastąpić, gdy znajdą lepszą wersję."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se uma fonte não tiver a faixa, o BitChord tenta a próxima. Fontes acima do YouTube podem substituí-lo quando encontram uma versão melhor."
+            "value" : "Se uma fonte não tiver a faixa, o CapyFlow tenta a próxima. Fontes acima do YouTube podem substituí-lo quando encontram uma versão melhor."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Если у источника нет трека или он недоступен, BitChord пробует следующий. Источники выше YouTube могут заменить его запись, если предоставляют более качественную версию."
+            "value" : "Если у источника нет трека или он недоступен, CapyFlow пробует следующий. Источники выше YouTube могут заменить его запись, если предоставляют более качественную версию."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "หากแหล่งข้อมูลหนึ่งไม่มีแทร็กหรือเชื่อมต่อไม่ได้ BitChord จะลองแหล่งถัดไป แหล่งข้อมูลที่อยู่เหนือ YouTube สามารถแทนที่การบันทึกของ YouTube ได้เมื่อให้เวอร์ชันที่ดีกว่า"
+            "value" : "หากแหล่งข้อมูลหนึ่งไม่มีแทร็กหรือเชื่อมต่อไม่ได้ CapyFlow จะลองแหล่งถัดไป แหล่งข้อมูลที่อยู่เหนือ YouTube สามารถแทนที่การบันทึกของ YouTube ได้เมื่อให้เวอร์ชันที่ดีกว่า"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bir kaynakta parça yoksa veya ulaşılamıyorsa BitChord bir sonrakini dener. YouTube üzerindeki kaynaklar daha iyi bir sürüm döndürdüklerinde onun kaydının yerini alabilir."
+            "value" : "Bir kaynakta parça yoksa veya ulaşılamıyorsa CapyFlow bir sonrakini dener. YouTube üzerindeki kaynaklar daha iyi bir sürüm döndürdüklerinde onun kaydının yerini alabilir."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nếu một nguồn không có bản nhạc hoặc không thể kết nối, BitChord sẽ thử nguồn tiếp theo. Các nguồn nằm trên YouTube có thể thay thế bản ghi âm của YouTube khi tìm được phiên bản tốt hơn."
+            "value" : "Nếu một nguồn không có bản nhạc hoặc không thể kết nối, CapyFlow sẽ thử nguồn tiếp theo. Các nguồn nằm trên YouTube có thể thay thế bản ghi âm của YouTube khi tìm được phiên bản tốt hơn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "如果某个来源没有该曲目或无法访问，BitChord 会尝试下一个来源。排在 YouTube 之前的来源如果返回更好的版本，可以替换其录音。"
+            "value" : "如果某个来源没有该曲目或无法访问，CapyFlow 会尝试下一个来源。排在 YouTube 之前的来源如果返回更好的版本，可以替换其录音。"
           }
         }
       }
@@ -92654,97 +92654,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Runs after BitChord's, on the whole audio session. Using both applies both."
+            "value" : "Runs after CapyFlow's, on the whole audio session. Using both applies both."
           }
         }
       }
@@ -96880,97 +96880,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ steht zum Download bereit."
+            "value" : "CapyFlow %1$@ steht zum Download bereit."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ is available to download."
+            "value" : "CapyFlow %1$@ is available to download."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ está disponible para descargar."
+            "value" : "CapyFlow %1$@ está disponible para descargar."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ est disponible au téléchargement."
+            "value" : "CapyFlow %1$@ est disponible au téléchargement."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ זמין להורדה."
+            "value" : "CapyFlow %1$@ זמין להורדה."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ डाउनलोड के लिए उपलब्ध है।"
+            "value" : "CapyFlow %1$@ डाउनलोड के लिए उपलब्ध है।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ tersedia untuk diunduh."
+            "value" : "CapyFlow %1$@ tersedia untuk diunduh."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ è disponibile per il download."
+            "value" : "CapyFlow %1$@ è disponibile per il download."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ がダウンロード可能です。"
+            "value" : "CapyFlow %1$@ がダウンロード可能です。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ jest dostępny do pobrania."
+            "value" : "CapyFlow %1$@ jest dostępny do pobrania."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O bitchord %1$@ está disponível para download."
+            "value" : "O CapyFlow %1$@ está disponível para download."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ доступен для загрузки."
+            "value" : "CapyFlow %1$@ доступен для загрузки."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ พร้อมให้ดาวน์โหลดแล้ว"
+            "value" : "CapyFlow %1$@ พร้อมให้ดาวน์โหลดแล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ indirilmeye hazır."
+            "value" : "CapyFlow %1$@ indirilmeye hazır."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord %1$@ đã sẵn sàng để tải xuống."
+            "value" : "CapyFlow %1$@ đã sẵn sàng để tải xuống."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ 现已可供下载。"
+            "value" : "CapyFlow %1$@ 现已可供下载。"
           }
         }
       }
@@ -96981,97 +96981,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ wird heruntergeladen…"
+            "value" : "CapyFlow %1$@ wird heruntergeladen…"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Downloading bitchord %1$@…"
+            "value" : "Downloading CapyFlow %1$@…"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Descargando bitchord %1$@…"
+            "value" : "Descargando CapyFlow %1$@…"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Téléchargement de bitchord %1$@…"
+            "value" : "Téléchargement de CapyFlow %1$@…"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "מוריד את bitchord %1$@…"
+            "value" : "מוריד את CapyFlow %1$@…"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ डाउनलोड हो रहा है…"
+            "value" : "CapyFlow %1$@ डाउनलोड हो रहा है…"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mengunduh bitchord %1$@…"
+            "value" : "Mengunduh CapyFlow %1$@…"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Download di bitchord %1$@ in corso…"
+            "value" : "Download di CapyFlow %1$@ in corso…"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ をダウンロード中…"
+            "value" : "CapyFlow %1$@ をダウンロード中…"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pobieranie bitchord %1$@…"
+            "value" : "Pobieranie CapyFlow %1$@…"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Baixando bitchord %1$@…"
+            "value" : "Baixando CapyFlow %1$@…"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Загрузка bitchord %1$@…"
+            "value" : "Загрузка CapyFlow %1$@…"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "กำลังดาวน์โหลด bitchord %1$@…"
+            "value" : "กำลังดาวน์โหลด CapyFlow %1$@…"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ indiriliyor…"
+            "value" : "CapyFlow %1$@ indiriliyor…"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang tải xuống BitChord %1$@…"
+            "value" : "Đang tải xuống CapyFlow %1$@…"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在下载 bitchord %1$@…"
+            "value" : "正在下载 CapyFlow %1$@…"
           }
         }
       }
@@ -97082,97 +97082,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ konnte nicht heruntergeladen werden."
+            "value" : "CapyFlow %1$@ konnte nicht heruntergeladen werden."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couldn’t download bitchord %1$@."
+            "value" : "Couldn’t download CapyFlow %1$@."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No se pudo descargar bitchord %1$@."
+            "value" : "No se pudo descargar CapyFlow %1$@."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossible de télécharger bitchord %1$@."
+            "value" : "Impossible de télécharger CapyFlow %1$@."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "לא ניתן היה להוריד את bitchord %1$@."
+            "value" : "לא ניתן היה להוריד את CapyFlow %1$@."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ डाउनलोड नहीं हो सका।"
+            "value" : "CapyFlow %1$@ डाउनलोड नहीं हो सका।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gagal mengunduh bitchord %1$@."
+            "value" : "Gagal mengunduh CapyFlow %1$@."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossibile scaricare bitchord %1$@."
+            "value" : "Impossibile scaricare CapyFlow %1$@."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ をダウンロードできませんでした。"
+            "value" : "CapyFlow %1$@ をダウンロードできませんでした。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nie udało się pobrać bitchord %1$@."
+            "value" : "Nie udało się pobrać CapyFlow %1$@."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Não foi possível baixar o bitchord %1$@."
+            "value" : "Não foi possível baixar o CapyFlow %1$@."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Не удалось загрузить bitchord %1$@."
+            "value" : "Не удалось загрузить CapyFlow %1$@."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ดาวน์โหลด bitchord %1$@ ไม่สำเร็จ"
+            "value" : "ดาวน์โหลด CapyFlow %1$@ ไม่สำเร็จ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ indirilemedi."
+            "value" : "CapyFlow %1$@ indirilemedi."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Không thể tải xuống BitChord %1$@."
+            "value" : "Không thể tải xuống CapyFlow %1$@."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法下载 bitchord %1$@。"
+            "value" : "无法下载 CapyFlow %1$@。"
           }
         }
       }
@@ -97183,97 +97183,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ ist bereit zur Installation."
+            "value" : "CapyFlow %1$@ ist bereit zur Installation."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ is ready to install."
+            "value" : "CapyFlow %1$@ is ready to install."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ está listo para instalar."
+            "value" : "CapyFlow %1$@ está listo para instalar."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ est prêt à être installé."
+            "value" : "CapyFlow %1$@ est prêt à être installé."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ מוכן להתקנה."
+            "value" : "CapyFlow %1$@ מוכן להתקנה."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ इंस्टॉल के लिए तैयार है।"
+            "value" : "CapyFlow %1$@ इंस्टॉल के लिए तैयार है।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ siap dipasang."
+            "value" : "CapyFlow %1$@ siap dipasang."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ è pronto da installare."
+            "value" : "CapyFlow %1$@ è pronto da installare."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ のインストール準備ができました。"
+            "value" : "CapyFlow %1$@ のインストール準備ができました。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ jest gotowy do zainstalowania."
+            "value" : "CapyFlow %1$@ jest gotowy do zainstalowania."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ está pronto para instalar."
+            "value" : "CapyFlow %1$@ está pronto para instalar."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ готов к установке."
+            "value" : "CapyFlow %1$@ готов к установке."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ พร้อมติดตั้งแล้ว"
+            "value" : "CapyFlow %1$@ พร้อมติดตั้งแล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ yüklenmeye hazır."
+            "value" : "CapyFlow %1$@ yüklenmeye hazır."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord %1$@ đã sẵn sàng để cài đặt."
+            "value" : "CapyFlow %1$@ đã sẵn sàng để cài đặt."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "bitchord %1$@ 已准备好安装。"
+            "value" : "CapyFlow %1$@ 已准备好安装。"
           }
         }
       }
@@ -100732,97 +100732,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Verbinde BitChord mit einem WebDAV-Musikordner – deinem Nextcloud-Musikverzeichnis oder einem beliebigen WebDAV-Server."
+            "value" : "Verbinde CapyFlow mit einem WebDAV-Musikordner – deinem Nextcloud-Musikverzeichnis oder einem beliebigen WebDAV-Server."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Point BitChord at a WebDAV music folder — your Nextcloud Music directory or any server speaking WebDAV."
+            "value" : "Point CapyFlow at a WebDAV music folder — your Nextcloud Music directory or any server speaking WebDAV."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conecta BitChord a una carpeta de música WebDAV: tu directorio de música de Nextcloud o cualquier servidor compatible con WebDAV."
+            "value" : "Conecta CapyFlow a una carpeta de música WebDAV: tu directorio de música de Nextcloud o cualquier servidor compatible con WebDAV."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relie BitChord à un dossier de musique WebDAV : ton dossier Musique Nextcloud ou n'importe quel serveur compatible WebDAV."
+            "value" : "Relie CapyFlow à un dossier de musique WebDAV : ton dossier Musique Nextcloud ou n'importe quel serveur compatible WebDAV."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "כוונו את BitChord לתיקיית מוזיקה ב-WebDAV — תיקיית המוזיקה שלכם ב-Nextcloud או כל שרת שתומך ב-WebDAV."
+            "value" : "כוונו את CapyFlow לתיקיית מוזיקה ב-WebDAV — תיקיית המוזיקה שלכם ב-Nextcloud או כל שרת שתומך ב-WebDAV."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord को किसी WebDAV संगीत फ़ोल्डर से जोड़ें — आपकी Nextcloud Music डायरेक्टरी या WebDAV सपोर्ट करने वाला कोई भी सर्वर।"
+            "value" : "CapyFlow को किसी WebDAV संगीत फ़ोल्डर से जोड़ें — आपकी Nextcloud Music डायरेक्टरी या WebDAV सपोर्ट करने वाला कोई भी सर्वर।"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Arahkan BitChord ke folder musik WebDAV — direktori Musik Nextcloud kamu atau server apa pun yang mendukung WebDAV."
+            "value" : "Arahkan CapyFlow ke folder musik WebDAV — direktori Musik Nextcloud kamu atau server apa pun yang mendukung WebDAV."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Collega BitChord a una cartella musicale WebDAV: la tua cartella Musica di Nextcloud o qualsiasi server compatibile WebDAV."
+            "value" : "Collega CapyFlow a una cartella musicale WebDAV: la tua cartella Musica di Nextcloud o qualsiasi server compatibile WebDAV."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordをWebDAVの音楽フォルダーに接続します — NextcloudのMusicフォルダーや、WebDAVに対応した任意のサーバーを使えます。"
+            "value" : "CapyFlowをWebDAVの音楽フォルダーに接続します — NextcloudのMusicフォルダーや、WebDAVに対応した任意のサーバーを使えます。"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wskaż BitChord folder z muzyką WebDAV – katalog Muzyka w Nextcloud lub dowolny serwer obsługujący WebDAV."
+            "value" : "Wskaż CapyFlow folder z muzyką WebDAV – katalog Muzyka w Nextcloud lub dowolny serwer obsługujący WebDAV."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conecte o BitChord a uma pasta de música WebDAV: seu diretório de Música do Nextcloud ou qualquer servidor compatível com WebDAV."
+            "value" : "Conecte o CapyFlow a uma pasta de música WebDAV: seu diretório de Música do Nextcloud ou qualquer servidor compatível com WebDAV."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Укажите BitChord музыкальную папку WebDAV — каталог «Музыка» в Nextcloud или любой сервер с поддержкой WebDAV."
+            "value" : "Укажите CapyFlow музыкальную папку WebDAV — каталог «Музыка» в Nextcloud или любой сервер с поддержкой WebDAV."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เชื่อม BitChord กับโฟลเดอร์เพลง WebDAV — ไดเรกทอรีเพลงใน Nextcloud ของคุณหรือเซิร์ฟเวอร์ใดก็ได้ที่รองรับ WebDAV"
+            "value" : "เชื่อม CapyFlow กับโฟลเดอร์เพลง WebDAV — ไดเรกทอรีเพลงใน Nextcloud ของคุณหรือเซิร์ฟเวอร์ใดก็ได้ที่รองรับ WebDAV"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord'u bir WebDAV müzik klasörüne yönlendir — Nextcloud Müzik dizinin ya da WebDAV destekleyen herhangi bir sunucu."
+            "value" : "CapyFlow'u bir WebDAV müzik klasörüne yönlendir — Nextcloud Müzik dizinin ya da WebDAV destekleyen herhangi bir sunucu."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trỏ BitChord tới thư mục nhạc WebDAV — thư mục Music trên Nextcloud của bạn hoặc bất kỳ máy chủ nào hỗ trợ WebDAV."
+            "value" : "Trỏ CapyFlow tới thư mục nhạc WebDAV — thư mục Music trên Nextcloud của bạn hoặc bất kỳ máy chủ nào hỗ trợ WebDAV."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "将 BitChord 指向一个 WebDAV 音乐文件夹 — 你的 Nextcloud 音乐目录或任何支持 WebDAV 的服务器。"
+            "value" : "将 CapyFlow 指向一个 WebDAV 音乐文件夹 — 你的 Nextcloud 音乐目录或任何支持 WebDAV 的服务器。"
           }
         }
       }
@@ -102550,97 +102550,97 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord öffnen"
+            "value" : "CapyFlow öffnen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord"
+            "value" : "Open CapyFlow"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abrir BitChord"
+            "value" : "Abrir CapyFlow"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvrir BitChord"
+            "value" : "Ouvrir CapyFlow"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "פתיחת BitChord"
+            "value" : "פתיחת CapyFlow"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord खोलें"
+            "value" : "CapyFlow खोलें"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buka BitChord"
+            "value" : "Buka CapyFlow"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Apri BitChord"
+            "value" : "Apri CapyFlow"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChordを開く"
+            "value" : "CapyFlowを開く"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open BitChord"
+            "value" : "Open CapyFlow"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abrir BitChord"
+            "value" : "Abrir CapyFlow"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Открыть BitChord"
+            "value" : "Открыть CapyFlow"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิด BitChord"
+            "value" : "เปิด CapyFlow"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord'u Aç"
+            "value" : "CapyFlow'u Aç"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mở BitChord"
+            "value" : "Mở CapyFlow"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "打开 BitChord"
+            "value" : "打开 CapyFlow"
           }
         }
       }
@@ -104755,7 +104755,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "BitChord Replay của bạn"
+            "value" : "CapyFlow Replay của bạn"
           }
         },
         "zh-Hans" : {
