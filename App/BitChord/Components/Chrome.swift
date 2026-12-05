@@ -59,18 +59,12 @@ struct SearchField: View {
         HStack(spacing: 8) {
             Image(systemName: AppSymbol.search).foregroundStyle(.secondary)
             TextField(prompt, text: $text)
-                .font(AppTheme.Typeface.body)
-                .foregroundStyle(AppTheme.textPrimary)
-                .tint(AppTheme.accent)
                 .focused(focus)
-                .submitLabel(.search)
-                .autocorrectionDisabled()
                 .textInputAutocapitalization(.never)
+                .autocorrectionDisabled()
+                .submitLabel(.search)
                 .onSubmit(onSubmit)
-                .textFieldStyle(.plain)
-                .frame(maxWidth: .infinity, minHeight: 22)
-                .background(AppTheme.searchFieldBackground)
-                .clipped()
+                .foregroundStyle(AppTheme.textPrimary)
                 .accessibilityIdentifier("search.field")
             if !text.isEmpty {
                 Button {
