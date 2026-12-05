@@ -24,7 +24,7 @@ struct AudioOutputSheet: View {
             VStack(alignment: .leading, spacing: 6) {
                 Text(L10n.audioOutput)
                     .font(.title3.weight(.bold))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(AppTheme.lyricsPrimary)
                     .padding(.leading, 4)
                     .padding(.bottom, 8)
                     .accessibilityAddTraits(.isHeader)
@@ -47,7 +47,7 @@ struct AudioOutputSheet: View {
         .sheet(item: $pipeline) { snapshot in
             AudioPipelineSheet(pipeline: snapshot.pipeline, isPlaying: isPlaying)
                 .presentationDetents([.large])
-                .presentationBackground(.ultraThinMaterial)
+                .presentationBackground(AppTheme.background.opacity(0.94))
                 // White-on-material like the sheet it opens from, whatever the system appearance.
                 .preferredColorScheme(.dark)
         }
@@ -76,30 +76,30 @@ private struct OutputRow: View {
         HStack(spacing: 13) {
             Image(systemName: PlayerOutputLabel.symbol(for: device.kind))
                 .font(.system(size: 18, weight: .medium))
-                .foregroundStyle(.white.opacity(device.isActive ? 1 : 0.7))
+                .foregroundStyle(AppTheme.lyricsPrimary.opacity(device.isActive ? 1 : 0.7))
                 .frame(width: 40, height: 40)
-                .background(Circle().fill(Color.white.opacity(device.isActive ? 0.16 : 0.08)))
+                .background(Circle().fill(AppTheme.lyricsAccent.opacity(device.isActive ? 0.16 : 0.08)))
             VStack(alignment: .leading, spacing: 2) {
                 Text(label)
                     .font(.body.weight(device.isActive ? .semibold : .regular))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(AppTheme.lyricsPrimary)
                     .lineLimit(1)
                 if device.isActive {
                     Text(L10n.audioOutputPlaying)
                         .font(.footnote)
-                        .foregroundStyle(.white.opacity(0.55))
+                        .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.55))
                 }
             }
             Spacer(minLength: 0)
             if device.isActive {
                 Image(systemName: AppSymbol.check)
                     .font(.body.weight(.semibold))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(AppTheme.lyricsPrimary)
             }
         }
         .padding(.horizontal, 14)
         .padding(.vertical, 12)
-        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(device.isActive ? 0.1 : 0.05)))
+        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(AppTheme.lyricsAccent.opacity(device.isActive ? 0.1 : 0.05)))
         // Nearly transparent rather than hidden: a hidden view takes no touches.
         .overlay { PlayerRoutePicker(invisible: true) }
         .accessibilityElement(children: .combine)
@@ -116,8 +116,8 @@ struct PlayerRoutePicker: UIViewRepresentable {
     func makeUIView(context: Context) -> AVRoutePickerView {
         let picker = AVRoutePickerView()
         picker.prioritizesVideoDevices = false
-        picker.tintColor = invisible ? .clear : .white
-        picker.activeTintColor = invisible ? .clear : .white
+picker.tintColor = invisible ? .clear : UIColor(AppTheme.lyricsAccent)
+picker.activeTintColor = invisible ? .clear : UIColor(AppTheme.lyricsAccent)
         return picker
     }
 
@@ -138,27 +138,27 @@ private struct PipelineRow: View {
             HStack(spacing: 13) {
                 Image(systemName: "waveform")
                     .font(.system(size: 17, weight: .medium))
-                    .foregroundStyle(.white.opacity(0.7))
+                    .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.7))
                     .frame(width: 40, height: 40)
-                    .background(Circle().fill(Color.white.opacity(0.08)))
+                    .background(Circle().fill(AppTheme.lyricsAccent.opacity(0.08)))
                 VStack(alignment: .leading, spacing: 2) {
                     Text(L10n.audioPipeline)
                         .font(.body)
-                        .foregroundStyle(.white.opacity(0.85))
+                        .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.85))
                     Text(summary)
                         .font(.footnote)
-                        .foregroundStyle(.white.opacity(0.55))
+                        .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.55))
                 }
                 .lineLimit(1)
                 Spacer(minLength: 0)
                 Image(systemName: AppSymbol.chevronRight)
                     .font(.footnote.weight(.semibold))
-                    .foregroundStyle(.white.opacity(0.35))
+                    .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.35))
                     .flipsForRightToLeftLayoutDirection(true)
             }
             .padding(.horizontal, 14)
             .padding(.vertical, 12)
-            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.05)))
+            .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(AppTheme.lyricsAccent.opacity(0.05)))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
@@ -173,13 +173,13 @@ private struct SystemVolumeRow: View {
         HStack(spacing: 12) {
             Image(systemName: "speaker.wave.2.fill")
                 .font(.body)
-                .foregroundStyle(.white.opacity(0.6))
+                .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.6))
                 .accessibilityHidden(true)
             PlayerSystemVolumeSlider()
                 .frame(height: 32)
         }
         .padding(.horizontal, 16)
         .padding(.vertical, 12)
-        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(Color.white.opacity(0.05)))
+        .background(RoundedRectangle(cornerRadius: 16, style: .continuous).fill(AppTheme.lyricsAccent.opacity(0.05)))
     }
 }

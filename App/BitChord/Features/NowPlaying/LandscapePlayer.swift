@@ -76,7 +76,7 @@ struct LandscapePlayer: View {
                 router.nowPlaying.close()
             } label: {
                 Capsule()
-                    .fill(Color.white.opacity(0.7))
+                    .fill(AppTheme.lyricsAccent.opacity(0.7))
                     .frame(width: 38, height: 5)
                     .frame(width: 88, height: 20)
                     .contentShape(Rectangle())
@@ -211,7 +211,7 @@ struct LandscapePlayer: View {
                 } label: {
                     Text(caption)
                         .font(.caption2.weight(.semibold))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(AppTheme.lyricsPrimary)
                         .shadow(color: .black.opacity(0.55), radius: 2, y: 1)
                         .lineLimit(1)
                 }

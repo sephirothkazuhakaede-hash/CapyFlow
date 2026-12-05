@@ -35,7 +35,7 @@ struct GoogleSignInScreen: View {
             GoogleSignInWebView(controller: session.controller)
                 .ignoresSafeArea(edges: .bottom)
         }
-        .background(Color(.systemBackground))
+        .background(AppTheme.background)
         .task {
             if startsLoading { await session.start() }
         }

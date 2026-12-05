@@ -171,7 +171,7 @@ struct LyricsShareSheet: View {
 
     private var previewContent: some View {
         ZStack {
-            RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color(.secondarySystemFill))
+            RoundedRectangle(cornerRadius: 18, style: .continuous).fill(AppTheme.creamElevated)
             if let card = model.card {
                 Image(uiImage: card)
                     .resizable()

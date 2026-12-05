@@ -317,7 +317,7 @@ final class LyricLineUIView: UIView, LyricClockListener {
         )
         guard start != edge, let gradient = CGGradient(
             colorsSpace: CGColorSpaceCreateDeviceRGB(),
-            colors: [UIColor(AppTheme.accent).cgColor, UIColor(AppTheme.accent).withAlphaComponent(0).cgColor] as CFArray,
+            colors: [UIColor(AppTheme.lyricsAccent).cgColor, UIColor(AppTheme.lyricsAccent).withAlphaComponent(0).cgColor] as CFArray,
             locations: [0, 1]
         ) else { return }
         context.saveGState()
@@ -355,7 +355,7 @@ final class LyricLineUIView: UIView, LyricClockListener {
                 // Shadow offset and blur are in device space, unaffected by the CTM.
                 let device = context.userSpaceToDeviceSpaceTransform
                 let offset = CGSize(width: throw_, height: 0).applying(device)
-                context.setShadow(offset: CGSize(width: offset.width, height: 0), blur: glowRadius * 2 * abs(device.a), color: UIColor(AppTheme.accent).withAlphaComponent(CGFloat(growth.bloom)).cgColor)
+                context.setShadow(offset: CGSize(width: offset.width, height: 0), blur: glowRadius * 2 * abs(device.a), color: UIColor(AppTheme.lyricsAccent).withAlphaComponent(CGFloat(growth.bloom)).cgColor)
                 context.translateBy(x: dx - throw_, y: dy)
                 context.translateBy(x: center.x, y: center.y)
                 context.scaleBy(x: CGFloat(growth.scale), y: CGFloat(growth.scale))
@@ -472,9 +472,9 @@ final class LyricLineUIView: UIView, LyricClockListener {
             let envelope = sin(.pi * t)
             let ease = 1 - (1 - t) * (1 - t)
             let center = CGPoint(x: anchor.x + drift.x * ease, y: anchor.y + drift.y * ease + 3 * t * t)
-            context.setFillColor(UIColor(AppTheme.accent).withAlphaComponent(envelope * 0.07).cgColor)
+            context.setFillColor(UIColor(AppTheme.lyricsAccent).withAlphaComponent(envelope * 0.07).cgColor)
             context.fillEllipse(in: CGRect(x: center.x - radius * 2.7, y: center.y - radius * 2.7, width: radius * 5.4, height: radius * 5.4))
-            context.setFillColor(UIColor(AppTheme.accent).withAlphaComponent(envelope * 0.58).cgColor)
+            context.setFillColor(UIColor(AppTheme.lyricsAccent).withAlphaComponent(envelope * 0.58).cgColor)
             context.fillEllipse(in: CGRect(x: center.x - radius, y: center.y - radius, width: radius * 2, height: radius * 2))
         }
     }

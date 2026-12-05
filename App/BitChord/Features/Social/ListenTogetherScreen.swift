@@ -432,7 +432,7 @@ struct PartyBadge: View {
             .foregroundStyle(.secondary)
             .padding(.horizontal, 8)
             .padding(.vertical, 2)
-            .background(Color(.tertiarySystemFill), in: Capsule())
+            .background(AppTheme.creamElevated, in: Capsule())
     }
 }
 

@@ -76,7 +76,7 @@ struct FrostedAlertCard<Content: View>: View {
                 .frame(width: alertWidth)
                 .background {
                     if settings.reduceDynamicBlur {
-                        Color(.secondarySystemBackground)
+                        AppTheme.creamElevated
                     } else {
                         Rectangle().fill(.regularMaterial)
                     }
@@ -188,7 +188,7 @@ struct AlertTextField: View {
         .font(.subheadline)
         .padding(.horizontal, 10)
         .padding(.vertical, 7)
-        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 8, style: .continuous))
+        .background(AppTheme.creamElevated, in: RoundedRectangle(cornerRadius: 8, style: .continuous))
     }
 }
 

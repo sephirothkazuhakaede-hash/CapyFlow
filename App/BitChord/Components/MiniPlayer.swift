@@ -99,7 +99,7 @@ struct MiniPlayer: View {
         .padding(.vertical, 8)
         .background {
             if settings.reduceDynamicBlur {
-                shape.fill(Color(.secondarySystemBackground))
+                shape.fill(AppTheme.creamElevated)
             } else {
                 shape.fill(.regularMaterial)
             }

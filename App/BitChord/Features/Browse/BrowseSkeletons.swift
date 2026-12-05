@@ -20,13 +20,13 @@ struct ShimmerBlock<S: Shape>: View {
 
     var body: some View {
         if reduceMotion {
-            shape.fill(Color(.secondarySystemFill))
+            shape.fill(AppTheme.creamElevated)
         } else {
             TimelineView(.animation) { context in
                 let phase = context.date.timeIntervalSinceReferenceDate
                     .truncatingRemainder(dividingBy: Self.period) / Self.period
                 shape
-                    .fill(Color(.secondarySystemFill))
+                    .fill(AppTheme.creamElevated)
                     .overlay {
                         GeometryReader { proxy in
                             let band = proxy.size.width * 0.5

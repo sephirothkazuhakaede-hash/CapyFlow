@@ -263,7 +263,7 @@ private struct PrivacyPill: View {
             .padding(.leading, 11)
             .padding(.trailing, 14)
             .padding(.vertical, 7)
-            .background(selected ? Color.accentColor : Color(.secondarySystemFill), in: Capsule())
+            .background(selected ? Color.accentColor : AppTheme.creamElevated, in: Capsule())
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(selected ? .isSelected : [])

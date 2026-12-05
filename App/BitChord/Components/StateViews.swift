@@ -18,7 +18,7 @@ struct SkeletonBlock: View {
 
     var body: some View {
         let block = RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
-            .fill(Color(.tertiarySystemFill))
+            .fill(AppTheme.creamElevated)
             .frame(width: width, height: height)
         if reduceMotion {
             block

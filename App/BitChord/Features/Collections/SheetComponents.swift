@@ -215,7 +215,7 @@ struct PillNameField: View {
             }
         }
         .padding(12)
-        .background(Color(.secondarySystemFill), in: RoundedRectangle(cornerRadius: 11, style: .continuous))
+        .background(AppTheme.creamElevated, in: RoundedRectangle(cornerRadius: 11, style: .continuous))
         .padding(.horizontal, 22)
         .padding(.vertical, 16)
     }

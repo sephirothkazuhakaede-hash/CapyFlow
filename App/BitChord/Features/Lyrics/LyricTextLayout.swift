@@ -99,7 +99,7 @@ final class LyricTextLayout {
         let baselineShift = max(typeface.lineHeight - font.lineHeight, 0) / 2
         storage = NSTextStorage(string: text, attributes: [
             .font: font,
-            .foregroundColor: UIColor(AppTheme.textPrimary),
+            .foregroundColor: UIColor(AppTheme.lyricsPrimary),
             .paragraphStyle: paragraph,
             .baselineOffset: baselineShift,
         ])

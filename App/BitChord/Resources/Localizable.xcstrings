@@ -4349,7 +4349,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Standard"
+            "value" : "CapyFlow Original"
           }
         },
         "en" : {
@@ -4450,7 +4450,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liquid Glass Clear"
+            "value" : "CapyFlow Lavender Glass"
           }
         }
       }
@@ -4461,7 +4461,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liquid Glass Clear Dark"
+            "value" : "CapyFlow Amethyst Glass"
           }
         }
       }
@@ -4472,7 +4472,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Liquid Glass Dark"
+            "value" : "CapyFlow Violet Night"
           }
         }
       }
@@ -4483,7 +4483,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monochrome"
+            "value" : "CapyFlow Ink"
           }
         }
       }

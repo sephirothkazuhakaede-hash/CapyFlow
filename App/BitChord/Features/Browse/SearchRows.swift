@@ -22,11 +22,11 @@ struct SearchFilterPills: View {
                         Text(BrowseStrings.filterLabel(entry))
                             .font(BrowseFont.label)
                             .lineLimit(1)
-                            .foregroundStyle(selected ? Color(.systemBackground) : Color.primary)
+                            .foregroundStyle(selected ? AppTheme.background : Color.primary)
                             .padding(.horizontal, 12)
                             .padding(.vertical, 6)
                             .background(
-                                selected ? Color.primary : Color(.secondarySystemFill),
+                                selected ? Color.primary : AppTheme.creamElevated,
                                 // Rounded, but well short of a capsule.
                                 in: RoundedRectangle(cornerRadius: 12, style: .continuous)
                             )

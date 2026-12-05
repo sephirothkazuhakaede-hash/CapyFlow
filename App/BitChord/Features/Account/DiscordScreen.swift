@@ -198,7 +198,7 @@ private struct DiscordAccountCard: View {
                         .frame(width: 10, height: 10)
                         // Ringed in the card's own colour so it reads as punched out of the photo.
                         .padding(2.5)
-                        .background(Circle().fill(Color(.secondarySystemGroupedBackground)))
+                        .background(Circle().fill(AppTheme.creamElevated))
                         .offset(x: 1, y: 1)
                         .accessibilityHidden(true)
                 }

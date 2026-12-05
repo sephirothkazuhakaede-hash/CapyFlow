@@ -133,7 +133,7 @@ struct ReplayShareSheet: View {
 
     private var previewContent: some View {
         ZStack {
-            RoundedRectangle(cornerRadius: 18, style: .continuous).fill(Color(.secondarySystemFill))
+            RoundedRectangle(cornerRadius: 18, style: .continuous).fill(AppTheme.creamElevated)
             if let poster = model.poster {
                 Image(uiImage: poster)
                     .resizable()
@@ -184,7 +184,7 @@ struct ShareActionLabel: View {
         .foregroundStyle(accent ? Color.white : Color.primary)
         .frame(maxWidth: .infinity)
         .padding(.vertical, 15)
-        .background((accent ? Color.accentColor : Color(.secondarySystemFill)).opacity(enabled ? 1 : 0.4),
+        .background((accent ? Color.accentColor : AppTheme.creamElevated).opacity(enabled ? 1 : 0.4),
                     in: RoundedRectangle(cornerRadius: 14, style: .continuous))
         .contentShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
     }

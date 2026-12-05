@@ -86,7 +86,7 @@ struct LocalMusicView: View {
                 .clipped()
         }
         .animation(.snappy(duration: 0.25), value: state.isSelecting)
-        .background(Color(.systemBackground))
+        .background(AppTheme.background)
         #if DEBUG
         .task(id: songs.count) { applyDebugTargets(listing) }
         #endif
@@ -192,7 +192,7 @@ struct LocalMusicView: View {
         .padding(.leading, 12)
         .padding(.trailing, 6)
         .frame(minHeight: 44)
-        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 11, style: .continuous))
+        .background(AppTheme.creamElevated, in: RoundedRectangle(cornerRadius: 11, style: .continuous))
     }
 
     /// DownloadSelectionBar: the Downloads folder's replacement for the search field.
@@ -254,7 +254,7 @@ struct LocalMusicView: View {
         }
         .padding(.horizontal, 4)
         .frame(minHeight: 44)
-        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 11, style: .continuous))
+        .background(AppTheme.creamElevated, in: RoundedRectangle(cornerRadius: 11, style: .continuous))
     }
 
     // MARK: - Content

@@ -35,7 +35,7 @@ struct ProfileSwitcher: View {
             },
             onOpenSettings: { Self.openSettings(router) }
         )
-        .presentationBackground(model.settings.reduceDynamicBlur ? AnyShapeStyle(Color(.systemBackground))
+        .presentationBackground(model.settings.reduceDynamicBlur ? AnyShapeStyle(AppTheme.background)
                                                                   : AnyShapeStyle(.thinMaterial))
         .presentationDragIndicator(.visible)
     }

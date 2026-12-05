@@ -32,7 +32,7 @@ struct PlayerTopStrip: View {
         ZStack(alignment: .top) {
             Button(action: onClose) {
                 Capsule()
-                    .fill(Color.white.opacity(0.7))
+                    .fill(AppTheme.lyricsAccent.opacity(0.7))
                     .frame(width: 38, height: 5)
                     .shadow(color: .black.opacity(0.25), radius: 2)
                     .frame(width: 88, height: 18)
@@ -45,7 +45,7 @@ struct PlayerTopStrip: View {
                 Button(action: onCaption) {
                     Text(caption)
                         .font(.caption2.weight(.semibold))
-                        .foregroundStyle(.white)
+                        .foregroundStyle(AppTheme.lyricsPrimary)
                         .shadow(color: .black.opacity(0.55), radius: 2, y: 1)
                         .lineLimit(1)
                         .padding(.horizontal, NowPlayingLayout.gutter)
@@ -105,7 +105,7 @@ struct PlayerCredits: View {
                     if song.isExplicit == true {
                         Image(systemName: AppSymbol.explicit)
                             .font(.caption)
-                            .foregroundStyle(.white.opacity(0.8))
+                            .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.8))
                             .accessibilityHidden(true)
                     }
                 }
@@ -113,7 +113,7 @@ struct PlayerCredits: View {
                 .onTapGesture { open(song.albumId) }
                 .accessibilityAddTraits(song.albumId == nil ? [] : .isLink)
                 PlayerMarqueeText(text: song.artist, font: compact ? .subheadline.weight(.medium) : .title3.weight(.medium),
-                            color: .white.opacity(0.55), enabled: !compact,
+                            color: AppTheme.lyricsAccent.opacity(0.55), enabled: !compact,
                             startDelay: titleOverflowing ? PlayerMarqueeText.artistStagger : 0)
                     .contentShape(Rectangle())
                     .onTapGesture { open(song.artistId) }

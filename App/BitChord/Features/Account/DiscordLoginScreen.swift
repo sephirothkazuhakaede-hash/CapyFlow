@@ -51,7 +51,7 @@ struct DiscordLoginScreen: View {
                 // flash up as the sheet goes away.
                 .opacity(controller.captured ? 0 : 1)
         }
-        .background(Color(.systemBackground))
+        .background(AppTheme.background)
         .onAppear {
             controller.resume()
             controller.onTokenCaptured = { token in

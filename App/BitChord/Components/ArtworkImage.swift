@@ -383,7 +383,7 @@ struct ArtworkImage: View {
         let shape = RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
         // The plate sets the size; everything else is an overlay proposed that same size.
         Rectangle()
-            .fill(Color(.secondarySystemFill))
+            .fill(AppTheme.creamElevated)
             .overlay {
                 if let shown = currentImage {
                     Image(uiImage: shown)

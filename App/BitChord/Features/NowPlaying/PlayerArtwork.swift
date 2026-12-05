@@ -167,7 +167,7 @@ struct PlayerSleeve: View {
                 } else {
                     Image(systemName: AppSymbol.musicNote)
                         .font(.system(size: 40, weight: .medium))
-                        .foregroundStyle(.white.opacity(0.35))
+                        .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.35))
                 }
             }
             .overlay {
@@ -240,17 +240,17 @@ struct PlayerNerdStatsOverlay: View {
         VStack(spacing: 1) {
             if let statsLine {
                 Text(statsLine)
-                    .foregroundStyle(.white.opacity(0.65))
+                    .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.65))
                     .accessibilityIdentifier("nowPlaying.nerdStats")
             }
             if let automixLine {
-                Text(automixLine).foregroundStyle(.white.opacity(0.5))
+                Text(automixLine).foregroundStyle(AppTheme.lyricsPrimary.opacity(0.5))
             }
             if let lockArt {
                 // Re-read every second: what the system lists and what it actually holds now.
                 TimelineView(.periodic(from: .now, by: 1)) { _ in
                     Text(Self.lockArtLine(lockArt.decision))
-                        .foregroundStyle(.white.opacity(0.5))
+                        .foregroundStyle(AppTheme.lyricsPrimary.opacity(0.5))
                         .lineLimit(3)
                 }
             }

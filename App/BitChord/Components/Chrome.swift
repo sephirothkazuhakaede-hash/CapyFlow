@@ -11,7 +11,7 @@ struct FrostedBackground: View {
 
     var body: some View {
         if reduceBlur {
-            Rectangle().fill(Color(.systemBackground))
+            Rectangle().fill(AppTheme.background)
         } else {
             Rectangle().fill(.bar)
         }
@@ -24,7 +24,7 @@ struct BottomFadeScrim: View {
 
     var body: some View {
         LinearGradient(
-            colors: [Color(.systemBackground).opacity(0), Color(.systemBackground).opacity(0.85)],
+            colors: [AppTheme.background.opacity(0), AppTheme.background.opacity(0.85)],
             startPoint: .top, endPoint: .bottom
         )
         .frame(height: height)
@@ -39,7 +39,7 @@ struct TopFadeScrim: View {
 
     var body: some View {
         LinearGradient(
-            colors: [Color(.systemBackground).opacity(0.9), Color(.systemBackground).opacity(0)],
+            colors: [AppTheme.background.opacity(0.9), AppTheme.background.opacity(0)],
             startPoint: .top, endPoint: .bottom
         )
         .frame(height: height)
@@ -80,7 +80,7 @@ struct SearchField: View {
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 10)
-        .background(Color(.tertiarySystemFill), in: RoundedRectangle(cornerRadius: 12, style: .continuous))
+        .background(AppTheme.creamElevated, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
     }
 }
 

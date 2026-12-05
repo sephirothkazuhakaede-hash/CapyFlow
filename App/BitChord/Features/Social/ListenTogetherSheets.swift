@@ -51,7 +51,7 @@ struct PartyFace: View {
     let name: String?
     var size: CGFloat
     var symbolScale: CGFloat = 0.5
-    var background: Color = Color(.secondarySystemFill)
+    var background: Color = AppTheme.creamElevated
 
     var body: some View {
         ZStack {
@@ -204,7 +204,7 @@ private struct NicknameRow: View {
                 .disabled(!enabled)
                 .padding(.horizontal, 16)
                 .frame(minHeight: 44)
-                .background(Color(.tertiarySystemFill), in: Capsule())
+                .background(AppTheme.creamElevated, in: Capsule())
                 .accessibilityIdentifier("party.nickname")
         }
     }
@@ -375,7 +375,7 @@ private struct CodeCell: View {
     var body: some View {
         let shape = RoundedRectangle(cornerRadius: 12, style: .continuous)
         ZStack {
-            shape.fill(Color(.tertiarySystemFill))
+            shape.fill(AppTheme.creamElevated)
             shape.strokeBorder(active && enabled ? Color.accentColor : Color(.separator), lineWidth: 1.5)
             if let character {
                 Text(String(character))
@@ -413,7 +413,7 @@ struct MemberAvatarStack: View {
         HStack(spacing: -12) {
             ForEach(Array(faces.enumerated()), id: \.offset) { _, member in
                 PartyFace(url: member.avatarUrl, name: member.displayName, size: faceSize)
-                    .overlay(Circle().strokeBorder(Color(.systemBackground), lineWidth: 2))
+                    .overlay(Circle().strokeBorder(AppTheme.background, lineWidth: 2))
             }
             if extra > 0 {
                 Text("+\(extra)")
@@ -421,7 +421,7 @@ struct MemberAvatarStack: View {
                     .foregroundStyle(.white)
                     .frame(width: faceSize, height: faceSize)
                     .background(Circle().fill(Color.accentColor))
-                    .overlay(Circle().strokeBorder(Color(.systemBackground), lineWidth: 2))
+                    .overlay(Circle().strokeBorder(AppTheme.background, lineWidth: 2))
             }
         }
         .accessibilityHidden(true)

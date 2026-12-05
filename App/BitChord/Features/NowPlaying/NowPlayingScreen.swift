@@ -184,12 +184,12 @@ struct NowPlayingScreen: View {
                 isPlaying: player.isPlaying
             )
             .presentationDetents([.medium, .large])
-            .presentationBackground(.ultraThinMaterial)
+            .presentationBackground(AppTheme.background.opacity(0.94))
             .preferredColorScheme(.dark)
         case .pipeline:
             AudioPipelineSheet(pipeline: AudioPipelineSheet.build(player: player, settings: settings), isPlaying: player.isPlaying)
                 .presentationDetents([.large])
-                .presentationBackground(.ultraThinMaterial)
+                .presentationBackground(AppTheme.background.opacity(0.94))
                 .preferredColorScheme(.dark)
         case .songActions:
             if let song = player.currentSong {
@@ -557,7 +557,7 @@ private struct PortraitPlayer: View {
             let enabled = towardsNext ? player.hasNext : player.hasPrevious
             Image(systemName: towardsNext ? "forward.fill" : "backward.fill")
                 .font(.footnote)
-                .foregroundStyle(.white)
+                .foregroundStyle(AppTheme.lyricsPrimary)
                 .opacity(min(travel / PlayerSkipSwipe.threshold, 1) * (enabled ? 0.85 : 0.3))
                 .offset(y: NowPlayingLayout.artTitleGap / 2 + 8)
                 .accessibilityHidden(true)

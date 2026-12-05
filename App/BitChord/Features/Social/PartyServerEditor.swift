@@ -152,7 +152,7 @@ struct PartyServerEditor: View {
                     .padding(.horizontal, 14)
                     .padding(.vertical, 9)
                     // Android's PillTextField: a capsule, like every other field on its cards.
-                    .background(Color(.tertiarySystemFill), in: Capsule())
+                    .background(AppTheme.creamElevated, in: Capsule())
                     .padding(.top, 12)
                     .accessibilityIdentifier("partyServer.field")
             }

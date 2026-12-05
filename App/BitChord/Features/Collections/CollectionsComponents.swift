@@ -171,7 +171,7 @@ struct LibraryShelfCard: View {
                     .frame(width: proxy.size.width, height: proxy.size.height)
                     .clipped()
             }
-            .background(Color(.secondarySystemFill))
+            .background(AppTheme.creamElevated)
         }
     }
 }
@@ -208,7 +208,7 @@ struct NewShelfCard: View {
         } label: {
             VStack(alignment: .leading, spacing: 0) {
                 RoundedRectangle(cornerRadius: 12, style: .continuous)
-                    .fill(Color(.secondarySystemFill))
+                    .fill(AppTheme.creamElevated)
                     .aspectRatio(1, contentMode: .fit)
                     .overlay {
                         Image(systemName: AppSymbol.plus)
