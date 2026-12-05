@@ -62,11 +62,16 @@ struct SearchField: View {
                 Text(text.isEmpty ? prompt : text)
                     .foregroundStyle(text.isEmpty ? .secondary : AppTheme.textPrimary)
                     .lineLimit(1)
+                    .truncationMode(.tail)
                 ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
                     .opacity(0.01)
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
                     .accessibilityIdentifier("search.field")
             }
             .font(.body)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .contentShape(Rectangle())
+            .onTapGesture { focus.wrappedValue = true }
             if !text.isEmpty {
                 Button {
                     text = ""
