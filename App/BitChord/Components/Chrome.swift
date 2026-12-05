@@ -58,20 +58,9 @@ struct SearchField: View {
     var body: some View {
         HStack(spacing: 8) {
             Image(systemName: AppSymbol.search).foregroundStyle(.secondary)
-            ZStack(alignment: .leading) {
-                Text(text.isEmpty ? prompt : text)
-                    .foregroundStyle(text.isEmpty ? .secondary : AppTheme.textPrimary)
-                    .lineLimit(1)
-                    .truncationMode(.tail)
-                ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
-                    .opacity(0.01)
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-                    .accessibilityIdentifier("search.field")
-            }
-            .font(.body)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .contentShape(Rectangle())
-            .onTapGesture { focus.wrappedValue = true }
+            ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
+                .frame(minWidth: 0, maxWidth: .infinity, minHeight: 22, maxHeight: 22)
+                .accessibilityIdentifier("search.field")
             if !text.isEmpty {
                 Button {
                     text = ""
@@ -115,6 +104,7 @@ private struct ClearSearchTextField: UIViewRepresentable {
         field.textColor = UIColor(AppTheme.textPrimary)
         field.tintColor = UIColor(AppTheme.accent)
         field.font = UIFont.preferredFont(forTextStyle: .body)
+        field.clearButtonMode = .never
         field.placeholder = prompt
         field.returnKeyType = .search
         field.autocapitalizationType = .none
