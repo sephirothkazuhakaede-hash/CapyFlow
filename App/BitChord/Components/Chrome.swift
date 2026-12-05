@@ -94,7 +94,13 @@ private struct ClearSearchTextField: UIViewRepresentable {
         let field = UITextField(frame: .zero)
         field.delegate = context.coordinator
         field.backgroundColor = .clear
+        field.layer.backgroundColor = UIColor.clear.cgColor
+        field.background = nil
+        field.setBackgroundImage(UIImage(), for: .normal)
+        field.isOpaque = false
         field.borderStyle = .none
+        field.layer.borderWidth = 0
+        field.layer.borderColor = UIColor.clear.cgColor
         field.textColor = UIColor(AppTheme.textPrimary)
         field.tintColor = UIColor(AppTheme.accent)
         field.font = UIFont.preferredFont(forTextStyle: .body)
