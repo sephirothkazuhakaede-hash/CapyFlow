@@ -94,6 +94,7 @@ struct ListenTogetherPage: View {
         }
         .listStyle(.insetGrouped)
         .scrollContentBackground(.hidden)
+        .background(Color.black.ignoresSafeArea())
         .navigationTitle(L10n.listenTogether)
         .navigationBarTitleDisplayMode(.large)
         .toolbarBackground(Color.clear, for: .navigationBar)

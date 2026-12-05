@@ -89,6 +89,7 @@ struct SettingsScreen: View {
             }
         }
         .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always), prompt: L10n.settingsSearchHint)
+        .background(Color.black.ignoresSafeArea())
         .background { SearchFieldRedraw() }
         .navigationTitle(L10n.settings)
         .navigationBarTitleDisplayMode(.large)
