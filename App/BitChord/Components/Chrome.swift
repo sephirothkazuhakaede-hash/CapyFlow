@@ -58,8 +58,17 @@ struct SearchField: View {
     var body: some View {
         HStack(spacing: 8) {
             Image(systemName: AppSymbol.search).foregroundStyle(.secondary)
-            ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
-                .frame(minWidth: 0, maxWidth: .infinity, minHeight: 22, maxHeight: 22)
+            TextField(prompt, text: $text)
+                .font(AppTheme.Typeface.body)
+                .foregroundStyle(AppTheme.textPrimary)
+                .tint(AppTheme.accent)
+                .focused(focus)
+                .submitLabel(.search)
+                .autocorrectionDisabled()
+                .textInputAutocapitalization(.never)
+                .onSubmit(onSubmit)
+                .textFieldStyle(.plain)
+                .frame(maxWidth: .infinity, minHeight: 22)
                 .accessibilityIdentifier("search.field")
             if !text.isEmpty {
                 Button {
@@ -77,69 +86,6 @@ struct SearchField: View {
         .padding(.horizontal, 12)
         .padding(.vertical, 10)
         .background(AppTheme.searchFieldBackground, in: RoundedRectangle(cornerRadius: 12, style: .continuous))
-    }
-}
-
-private struct ClearSearchTextField: UIViewRepresentable {
-    @Binding var text: String
-    let prompt: String
-    var focus: FocusState<Bool>.Binding
-    let onSubmit: () -> Void
-
-    func makeCoordinator() -> Coordinator { Coordinator(self) }
-
-    func makeUIView(context: Context) -> UITextField {
-        let field = UITextField(frame: .zero)
-        field.delegate = context.coordinator
-        field.backgroundColor = .clear
-        field.layer.backgroundColor = UIColor.clear.cgColor
-        field.layer.borderWidth = 0
-        field.borderStyle = .none
-        field.isOpaque = false
-        field.textColor = UIColor(AppTheme.textPrimary)
-        field.tintColor = UIColor(AppTheme.searchFieldSelection)
-        field.font = UIFont.preferredFont(forTextStyle: .body)
-        field.attributedPlaceholder = NSAttributedString(
-            string: prompt,
-            attributes: [.foregroundColor: UIColor(AppTheme.textSecondary)]
-        )
-        field.returnKeyType = .search
-        field.autocapitalizationType = .none
-        field.autocorrectionType = .no
-        field.background = nil
-        field.disabledBackground = nil
-        field.addTarget(context.coordinator, action: #selector(Coordinator.textChanged(_:)), for: .editingChanged)
-        return field
-    }
-
-    func updateUIView(_ field: UITextField, context: Context) {
-        context.coordinator.parent = self
-        if field.text != text, field.markedTextRange == nil { field.text = text }
-        guard focus.wrappedValue, !field.isFirstResponder, !context.coordinator.focusRequestPending else { return }
-        context.coordinator.focusRequestPending = true
-        DispatchQueue.main.async {
-            context.coordinator.focusRequestPending = false
-            guard self.focus.wrappedValue, field.window != nil, !field.isFirstResponder else { return }
-            field.becomeFirstResponder()
-        }
-    }
-
-    final class Coordinator: NSObject, UITextFieldDelegate {
-        var parent: ClearSearchTextField
-        var focusRequestPending = false
-
-        init(_ parent: ClearSearchTextField) { self.parent = parent }
-
-        @objc func textChanged(_ field: UITextField) { parent.text = field.text ?? "" }
-
-        func textFieldDidBeginEditing(_ textField: UITextField) { parent.focus.wrappedValue = true }
-        func textFieldDidEndEditing(_ textField: UITextField) { parent.focus.wrappedValue = false }
-
-        func textFieldShouldReturn(_ textField: UITextField) -> Bool {
-            parent.onSubmit()
-            textField.resignFirstResponder()
-            return true
-        }
     }
 }
 
