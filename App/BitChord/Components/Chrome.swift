@@ -95,8 +95,8 @@ private struct ClearSearchTextField: UIViewRepresentable {
         field.delegate = context.coordinator
         field.backgroundColor = .clear
         field.layer.backgroundColor = UIColor.clear.cgColor
-        field.background = UIImage()
-        field.disabledBackground = UIImage()
+        field.background = nil
+        field.disabledBackground = nil
         field.isOpaque = false
         field.borderStyle = .none
         field.layer.borderWidth = 0
