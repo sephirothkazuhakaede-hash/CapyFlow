@@ -1,12 +1,14 @@
 {
-  "images" : [
+  "images": [
     {
-      "filename" : "capybara.png",
-      "idiom" : "universal"
+      "filename": "capybara.png",
+      "idiom": "universal",
+      "platform": "ios",
+      "size": "1024x1024"
     }
   ],
-  "info" : {
-    "author" : "xcode",
-    "version" : 1
+  "info": {
+    "author": "xcode",
+    "version": 1
   }
 }
