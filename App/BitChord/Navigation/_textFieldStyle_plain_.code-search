@@ -1,0 +1,9 @@
+# Query: .textFieldStyle(.plain)
+# ContextLines: 1
+
+1 result - 1 file
+
+App/BitChord/Components/Chrome.swift:
+  63                  .foregroundStyle(AppTheme.textPrimary)
+  64:                
+  65                  .textInputAutocapitalization(.never)
