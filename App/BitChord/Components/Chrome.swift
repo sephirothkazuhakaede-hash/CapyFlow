@@ -58,14 +58,8 @@ struct SearchField: View {
     var body: some View {
         HStack(spacing: 8) {
             Image(systemName: AppSymbol.search).foregroundStyle(.secondary)
-            TextField(prompt, text: $text)
-                .focused(focus)
-                .textFieldStyle(.plain)
-                .background(Color.clear)
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .submitLabel(.search)
-                .onSubmit(onSubmit)
+            ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
+                .frame(height: 22)
                 .accessibilityIdentifier("search.field")
             if !text.isEmpty {
                 Button {
@@ -88,6 +82,55 @@ struct SearchField: View {
 
 /// The toast a queue action leaves above the mini player (QueueActionNotice.kt): "Song added to
 /// queue", "Only the host can do that". It clears itself after a moment.
+private struct ClearSearchTextField: UIViewRepresentable {
+    @Binding var text: String
+    let prompt: String
+    var focus: FocusState<Bool>.Binding
+    let onSubmit: () -> Void
+
+    func makeCoordinator() -> Coordinator { Coordinator(self) }
+
+    func makeUIView(context: Context) -> UITextField {
+        let field = UITextField(frame: .zero)
+        field.delegate = context.coordinator
+        field.backgroundColor = .clear
+        field.borderStyle = .none
+        field.textColor = UIColor(AppTheme.textPrimary)
+        field.tintColor = UIColor(AppTheme.accent)
+        field.font = UIFont.preferredFont(forTextStyle: .body)
+        field.placeholder = prompt
+        field.returnKeyType = .search
+        field.autocapitalizationType = .none
+        field.autocorrectionType = .no
+        field.addTarget(context.coordinator, action: #selector(Coordinator.textChanged(_:)), for: .editingChanged)
+        return field
+    }
+
+    func updateUIView(_ field: UITextField, context: Context) {
+        context.coordinator.parent = self
+        if field.text != text { field.text = text }
+        if focus.wrappedValue, !field.isFirstResponder { field.becomeFirstResponder() }
+        if !focus.wrappedValue, field.isFirstResponder { field.resignFirstResponder() }
+    }
+
+    final class Coordinator: NSObject, UITextFieldDelegate {
+        var parent: ClearSearchTextField
+
+        init(_ parent: ClearSearchTextField) { self.parent = parent }
+
+        @objc func textChanged(_ field: UITextField) { parent.text = field.text ?? "" }
+
+        func textFieldDidBeginEditing(_ textField: UITextField) { parent.focus.wrappedValue = true }
+        func textFieldDidEndEditing(_ textField: UITextField) { parent.focus.wrappedValue = false }
+
+        func textFieldShouldReturn(_ textField: UITextField) -> Bool {
+            parent.onSubmit()
+            textField.resignFirstResponder()
+            return true
+        }
+    }
+}
+
 struct QueueNoticeView: View {
     let notice: QueueNotice
 
