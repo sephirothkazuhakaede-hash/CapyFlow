@@ -58,9 +58,15 @@ struct SearchField: View {
     var body: some View {
         HStack(spacing: 8) {
             Image(systemName: AppSymbol.search).foregroundStyle(.secondary)
-            ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
-                .frame(height: 22)
-                .accessibilityIdentifier("search.field")
+            ZStack(alignment: .leading) {
+                Text(text.isEmpty ? prompt : text)
+                    .foregroundStyle(text.isEmpty ? .secondary : AppTheme.textPrimary)
+                    .lineLimit(1)
+                ClearSearchTextField(text: $text, prompt: prompt, focus: focus, onSubmit: onSubmit)
+                    .opacity(0.01)
+                    .accessibilityIdentifier("search.field")
+            }
+            .font(.body)
             if !text.isEmpty {
                 Button {
                     text = ""
